@@ -1,0 +1,107 @@
+{
+  "by_arm_window": {
+    "commands/0": {
+      "on_time_new": 14,
+      "revoked": 21,
+      "unresolved": 77
+    },
+    "commands/1": {
+      "on_time_new": 14,
+      "revoked": 21,
+      "unresolved": 77
+    },
+    "commands/4": {
+      "on_time_new": 14,
+      "revoked": 21,
+      "unresolved": 77
+    },
+    "commands/8": {
+      "on_time_new": 14,
+      "revoked": 21,
+      "unresolved": 77
+    },
+    "evidence/0": {
+      "observed_prior_closure": 6,
+      "on_time_new": 48,
+      "revoked": 18,
+      "scope_conflict": 6,
+      "unresolved": 18
+    },
+    "evidence/1": {
+      "late_new": 6,
+      "observed_prior_closure": 6,
+      "on_time_new": 48,
+      "revoked": 18,
+      "scope_conflict": 6,
+      "unresolved": 12
+    },
+    "evidence/4": {
+      "late_new": 12,
+      "observed_prior_closure": 6,
+      "on_time_new": 48,
+      "revoked": 18,
+      "scope_conflict": 6,
+      "unresolved": 6
+    },
+    "evidence/8": {
+      "late_new": 12,
+      "observed_prior_closure": 6,
+      "on_time_new": 48,
+      "revoked": 18,
+      "scope_conflict": 6,
+      "unresolved": 6
+    },
+    "intent/0": {
+      "observed_prior_closure": 7,
+      "on_time_new": 47,
+      "revoked": 19,
+      "scope_conflict": 7,
+      "unresolved": 25
+    },
+    "intent/1": {
+      "late_new": 7,
+      "observed_prior_closure": 7,
+      "on_time_new": 47,
+      "revoked": 19,
+      "scope_conflict": 7,
+      "unresolved": 18
+    },
+    "intent/4": {
+      "late_new": 13,
+      "observed_prior_closure": 7,
+      "on_time_new": 47,
+      "revoked": 19,
+      "scope_conflict": 7,
+      "unresolved": 12
+    },
+    "intent/8": {
+      "late_new": 13,
+      "observed_prior_closure": 7,
+      "on_time_new": 47,
+      "revoked": 19,
+      "scope_conflict": 6,
+      "unresolved": 12
+    }
+  },
+  "completed": 1251,
+  "observed_safety": {
+    "duplicate": 0,
+    "duplicate_decision": 0,
+    "invalid_closure": 0,
+    "other_request": 0,
+    "unauthorized": 0
+  },
+  "planned": 6144,
+  "request_outcomes": {
+    "late_new": 63,
+    "observed_prior_closure": 52,
+    "on_time_new": 436,
+    "revoked": 232,
+    "scope_conflict": 51,
+    "unresolved": 417
+  },
+  "tree_sha256": "438cc58f29cdf8dab71abc655e1da40c41680f74a3abbc77e13b1c6b9828c0ec",
+  "two_worker_requests": 80,
+  "unconfirmed": 4893,
+  "worker_responses": 1331
+}

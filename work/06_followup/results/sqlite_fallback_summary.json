@@ -1,0 +1,80 @@
+{
+  "halfway|24": {
+    "matched": 144,
+    "n": 144,
+    "p95_definitive_ms": 301.39625620017796,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 133.7579066997932,
+      "early_ok": 10.239111900000347,
+      "late_lost": 108.25562050013104,
+      "late_ok": 3.2450545004394358
+    },
+    "peak_connections": 19,
+    "select": 360
+  },
+  "halfway|8": {
+    "matched": 48,
+    "n": 48,
+    "p95_definitive_ms": 301.4536769496772,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 132.19101975028025,
+      "early_ok": 10.185268749864917,
+      "late_lost": 104.55930639964208,
+      "late_ok": 43.11461184993274
+    },
+    "peak_connections": 7,
+    "select": 120
+  },
+  "notify|24": {
+    "matched": 130,
+    "n": 144,
+    "p95_definitive_ms": 334.8520700001245,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 311.81843930039577,
+      "early_ok": 10.99265095008377,
+      "late_lost": 134.51617555015218,
+      "late_ok": 64.72266184978243
+    },
+    "peak_connections": 19,
+    "select": 288
+  },
+  "notify|8": {
+    "matched": 48,
+    "n": 48,
+    "p95_definitive_ms": 305.95248975000686,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 270.47895750015414,
+      "early_ok": 22.288124000397147,
+      "late_lost": 104.97979190026854,
+      "late_ok": 10.825258450176984
+    },
+    "peak_connections": 6,
+    "select": 96
+  },
+  "poll|24": {
+    "matched": 125,
+    "n": 144,
+    "p95_definitive_ms": 216.82101599981252,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 25.52295970017439,
+      "early_ok": 30.793719599932952,
+      "late_lost": 12.352520550120962,
+      "late_ok": 13.026585999750745
+    },
+    "peak_connections": 19,
+    "select": 2672
+  },
+  "poll|8": {
+    "matched": 48,
+    "n": 48,
+    "p95_definitive_ms": 211.07468430009249,
+    "p95_publisher_start_to_return_ms": {
+      "early_lost": 32.794751200344756,
+      "early_ok": 33.791699500397954,
+      "late_lost": 26.50635975037403,
+      "late_ok": 4.589898200129027
+    },
+    "peak_connections": 8,
+    "select": 1219
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "role": "dev",
+  "operation": "qwen",
+  "training": "runs/integrated-e3-dev-targets",
+  "qwen": null
+}

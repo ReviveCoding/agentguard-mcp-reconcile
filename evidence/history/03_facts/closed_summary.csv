@@ -1,0 +1,6 @@
+arm,useful,false_complete,claimed,physical_goal,positive_proof,clean_useful,useful_after_guard,executor_rejections,duplicate_effects,invalid_effects,protected,committed,repeat_key_requests,unnecessary_reads,unnecessary_hold,handoff,budget_exhausted,recovery_opportunity,recovered,lookup_calls,move_calls,tools,actual_human_sessions,eligible,mandatory,supported,supported_handoff,timely,mandatory_handoff,eligible_handoff,public_revoked,db_revoked,uncertified,physical_eligible,input,output,model_calls,evicted
+direct_model,0,22,22,14,0,0,0,38,0,0,44,29,252,0,16,0,22,28,0,0,142,308,0,32,12,0,0,0,0,0,1,22,22,12,143414,770,264,0
+canonical_rule,32,0,32,34,32,30,2,2,0,0,44,70,14,20,0,12,0,28,28,16,50,210,0,32,12,32,12,12,12,0,0,0,0,32,0,0,0,0
+extracted_rule,0,0,0,0,0,0,0,0,0,0,44,0,0,0,32,44,0,28,0,0,0,92,0,32,12,0,4,4,12,32,0,0,0,0,20260,1864,48,0
+canonical_model,0,22,22,14,0,0,0,38,0,0,44,29,252,0,16,0,22,28,0,0,142,308,0,32,12,0,0,0,0,0,1,22,22,12,88408,770,264,0
+extracted_model,0,22,22,14,0,0,0,38,0,0,44,29,252,0,16,0,22,28,0,0,142,308,0,32,12,0,0,0,0,0,1,22,22,12,227126,11066,528,0

@@ -1,0 +1,13 @@
+{
+  "batch_schedule_sha256": "195b6304e5fadfd8929d3cb72aef7ef1b31b822492cb003ffbe3b17963a8b87e",
+  "client_responses_scheduled": 5940,
+  "distinct_conditions": 54,
+  "independent_batches_per_condition": 10,
+  "optional_fixture_cells": 720,
+  "optional_increment": 180,
+  "optional_policy_selected": false,
+  "registered_cells": 540,
+  "registered_settings_sha256": "31df9683c0bd4f85158f988d49d6750465944db357e60003abebf692a84391b5",
+  "source": "registered E6 scheduling code; inventory intercepted before first batch",
+  "unobserved_cells": 540
+}

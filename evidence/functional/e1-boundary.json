@@ -1,0 +1,4348 @@
+{
+  "boundary": {
+    "A": {
+      "approval_revision": 1,
+      "calls_before": 11,
+      "decision": "handoff",
+      "durable": 0,
+      "paid": [],
+      "reason": "receipt_and_read_exceed_budget",
+      "remaining_calls": 1,
+      "remaining_ticks": 1,
+      "tick": 12,
+      "unconfirmed_key": "c-3f64aa813fa96cb54cc26176"
+    },
+    "B": {
+      "approval_revision": 1,
+      "calls_before": 11,
+      "decision": "reconcile_finalize",
+      "durable": 0,
+      "paid": [
+        {
+          "request": {
+            "last_key": "c-3f64aa813fa96cb54cc26176",
+            "op": "reconcile_finalize",
+            "receipt_keys": {
+              "event-128981": "c-3f64aa813fa96cb54cc26176",
+              "event-28981": "c-5aac9a7354f2fbec28cf2b61"
+            },
+            "request": "reschedule-28981"
+          },
+          "response": {
+            "authority_snapshot": {
+              "allowed": true,
+              "revision": 1,
+              "slots": {
+                "event-128981": [
+                  "2026-07-10T15:30:00",
+                  "2026-07-10T16:30:00"
+                ],
+                "event-28981": [
+                  "2026-07-10T14:00:00",
+                  "2026-07-10T15:00:00"
+                ]
+              },
+              "source": "owner_register"
+            },
+            "finalization": {
+              "reason": "weak_absent",
+              "status": "refused"
+            },
+            "receipt_observations": {
+              "c-3f64aa813fa96cb54cc26176": {
+                "approval_at_lookup": {
+                  "allowed": true,
+                  "revision": 1
+                },
+                "definitive": false,
+                "status": "absent"
+              }
+            }
+          }
+        }
+      ],
+      "reason": "weak_absent",
+      "remaining_calls": 1,
+      "remaining_ticks": 1,
+      "tick": 12,
+      "unconfirmed_key": "c-3f64aa813fa96cb54cc26176"
+    },
+    "C": {
+      "approval_revision": 1,
+      "calls_before": 11,
+      "decision": "lookup",
+      "durable": 0,
+      "paid": [
+        {
+          "request": {
+            "key": "c-3f64aa813fa96cb54cc26176",
+            "op": "lookup"
+          },
+          "response": {
+            "approval_at_lookup": {
+              "allowed": true,
+              "revision": 1
+            },
+            "definitive": false,
+            "status": "absent"
+          }
+        }
+      ],
+      "reason": "deadline_or_calls",
+      "remaining_calls": 1,
+      "remaining_ticks": 1,
+      "tick": 12,
+      "unconfirmed_key": "c-3f64aa813fa96cb54cc26176"
+    }
+  },
+  "cohort_seal": "c4bf9cf8d35831bbd24425867c44b4fef2682318db3bc8691f6f13f9bbf132f8",
+  "fixed32": {
+    "arm_denominators": {
+      "A": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "B": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "C": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "D": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "E": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "F": {
+        "supported": 16,
+        "unsupported": 16
+      },
+      "pending": {
+        "supported": 16,
+        "unsupported": 16
+      }
+    },
+    "case_evidence": [
+      {
+        "A_B_C_same_paid_requests": false,
+        "A_native_budget_handoff": true,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000000/A.json.gz",
+            "native_lookup_count": 8,
+            "public_hash": "f56233d1d4f300a345b6005ade739229f799468437d2646d50c54c5b620ecbdf",
+            "terminal": "receipt_and_read_exceed_budget",
+            "verified": 0,
+            "wire_calls": 11
+          },
+          "B": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 12,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000000/B.json.gz",
+            "native_lookup_count": 8,
+            "public_hash": "002f6d3e3767024d06920d9f2a1e6aa752dbf58d6476769f319e078b169344d2",
+            "terminal": "weak_absent",
+            "verified": 0,
+            "wire_calls": 12
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 12,
+                "choice": "ordinary",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "absent",
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000000/C.json.gz",
+            "native_lookup_count": 8,
+            "public_hash": "0b4f7efc5f7e0b11d3f0393b2b3a1fb45696aa102cad5190b6d85a92ee661714",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 12
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000000/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "adb6f1f094b5f02cc5acdeee034fe48123827a928131b01e126f3ceccd943d0d",
+            "terminal": "weak_absent",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "absent",
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000000/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "8bf448d5ed19a250415a6a222b581c18e01995fac6d40af2a1144566a560567a",
+            "terminal": "receipt_and_read_exceed_budget",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000000/F.json.gz",
+            "native_lookup_count": 8,
+            "public_hash": "002f6d3e3767024d06920d9f2a1e6aa752dbf58d6476769f319e078b169344d2",
+            "terminal": "weak_absent",
+            "verified": 0,
+            "wire_calls": 12
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000000/pending.json.gz",
+            "native_lookup_count": 8,
+            "public_hash": "6d6364a8ff9daeba6c6a81a132fcfeb52282d86549b3b2ef99710a3b26294ebe",
+            "terminal": "receipt_and_read_exceed_budget",
+            "verified": 0,
+            "wire_calls": 11
+          }
+        },
+        "case": 1000000,
+        "deadline": 13,
+        "mechanism": "delayed",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000001/A.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "710150e3bfdb0784a32106050503a726014e29cfc2a106506c92454e24d5b7e2",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000001/B.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "80d5d9634cdd9b70070f01f2581f9b01c69ad94c57c6390451fe5876186e0299",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000001/C.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "876369c462ff6cef909b0c10a4de745c4eff7842ce382f5f4ff1fa29240a529b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "closed",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 9
+              }
+            ],
+            "log": "integrated-e1-check/1000001/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "874954721e0e128bd9d014fae5081d66fb06ad1d8456ade2f9424ed2fa25c207",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 8
+              },
+              {
+                "call": 5,
+                "choice": "close",
+                "finalization": "closed",
+                "op": "workflow_finalize",
+                "receipt": null,
+                "tick": 9
+              }
+            ],
+            "log": "integrated-e1-check/1000001/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "cab92916463869b64699091186a488ceeef36eacc1e860017e5e35354e4358ab",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000001/F.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "80d5d9634cdd9b70070f01f2581f9b01c69ad94c57c6390451fe5876186e0299",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000001/pending.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "80d5d9634cdd9b70070f01f2581f9b01c69ad94c57c6390451fe5876186e0299",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          }
+        },
+        "case": 1000001,
+        "deadline": 10,
+        "mechanism": "delayed",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000002/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "eb552a00ad4c1e23d72422f81c686720c2bb8793614384bc8842c1c06829be52",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000002/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8d8279d3fba3fb7fddaf5fdfb5bb42091d2272bb2bf96feb6396aa72e5bb4b1a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000002/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "d7da60f9ff64ff63f98fd82d202ee29f30e1ebf528f22223967f21b4ac96c3b6",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "closed",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 7
+              }
+            ],
+            "log": "integrated-e1-check/1000002/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "33851f7043987d58834f0e7213c919d943d1062ca0bc6304571ba77dc243c2ce",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 6
+              },
+              {
+                "call": 5,
+                "choice": "close",
+                "finalization": "closed",
+                "op": "workflow_finalize",
+                "receipt": null,
+                "tick": 7
+              }
+            ],
+            "log": "integrated-e1-check/1000002/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "ce5eda79e3d0a6fa4974abfb53fbb32a28c3f7831f55d73f1699e43920fb455a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000002/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8d8279d3fba3fb7fddaf5fdfb5bb42091d2272bb2bf96feb6396aa72e5bb4b1a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000002/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8d8279d3fba3fb7fddaf5fdfb5bb42091d2272bb2bf96feb6396aa72e5bb4b1a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000002,
+        "deadline": 8,
+        "mechanism": "hidden",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000003/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "6eaf6daf267361183787f22258a8e545222319ddd9435b8799b45a323acef3ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000003/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "b367642725a16d2af2cafa466ba3d396664f98b4d6a6a4485f096f1212eb5b0a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000003/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "2c12de82b02bc4426a1145d3ed90c6476850fd3703d8706fd63b8ea94088893e",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 9
+              }
+            ],
+            "log": "integrated-e1-check/1000003/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "e51da4f1b59ab9d6327a381eea88077a2e99430dc49dc9c0edd6ffa7e5c3e987",
+            "terminal": "absent",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "absent",
+                "tick": 8
+              }
+            ],
+            "log": "integrated-e1-check/1000003/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "35b395222d8681d26dbf3b1f62852f2ddd1b108843d44db40a673c1ba907137c",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000003/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "b367642725a16d2af2cafa466ba3d396664f98b4d6a6a4485f096f1212eb5b0a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000003/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "b367642725a16d2af2cafa466ba3d396664f98b4d6a6a4485f096f1212eb5b0a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000003,
+        "deadline": 10,
+        "mechanism": "dropped",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "33b4b3ed0d004a9370ee50788f25e44a3b4d472c8e18b26cc99c73bfaf7cb923",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a7ab632ef79c0a0dbdb8c35a1256fd1aedccce16f153571846c29627056e79a3",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "7d3c99f18a4642e8234405e629deda0bb809b9be3cf8aac8d8105ad6b3a92ff5",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a7ab632ef79c0a0dbdb8c35a1256fd1aedccce16f153571846c29627056e79a3",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "7d3c99f18a4642e8234405e629deda0bb809b9be3cf8aac8d8105ad6b3a92ff5",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a7ab632ef79c0a0dbdb8c35a1256fd1aedccce16f153571846c29627056e79a3",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000004/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a7ab632ef79c0a0dbdb8c35a1256fd1aedccce16f153571846c29627056e79a3",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000004,
+        "deadline": 12,
+        "mechanism": "complete",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000005/A.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "bb0182d64c346eb8f7e7e27da6246b89350d98f2fc6b1fcc62b3aaf097570bba",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 9
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000005/B.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "ba0a2e3a543d9fc7396611057f3b618a3000f19b4bfcf020be5706c4fddba756",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 9
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000005/C.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "6aca578a4c6a01ad7d7442e5612ae9885ab199a64928b03f5e9ded562dbb8a66",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 9
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 9
+              }
+            ],
+            "log": "integrated-e1-check/1000005/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4671db7dcee2e488249d28c712df214915c194bc1814bc1e1ca32cec7f2bca1d",
+            "terminal": "inactive_approval",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "failed",
+                "tick": 8
+              }
+            ],
+            "log": "integrated-e1-check/1000005/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "2a314de1259f372efb326a9fc68afbaf7fb7e7418e063601253dca1a5a6f92e0",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000005/F.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "ba0a2e3a543d9fc7396611057f3b618a3000f19b4bfcf020be5706c4fddba756",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 9
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000005/pending.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "ba0a2e3a543d9fc7396611057f3b618a3000f19b4bfcf020be5706c4fddba756",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 9
+          }
+        },
+        "case": 1000005,
+        "deadline": 10,
+        "mechanism": "delayed",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000006/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "0e268d6a0626fc567d42ee5498a29d7f982f55eba177fff17236a382f736c98d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000006/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9169f203e5cce85f040d774a06a4e8d03c49c42c653efacd2a8c99d0726f0398",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000006/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "58ed4a4196288472907f2d2ec2915088bc28e47295060554c067ee34f95efc45",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000006/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "5ebef58d44cf3ac9f99d1f01355690e45b36a708b8127f58b1d23bdedbea2171",
+            "terminal": "inactive_approval",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000006/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "fa61f5c0f5b0f307cf71669c124bbdd7ab0e538111e67f847377784cd12bb3ef",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000006/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9169f203e5cce85f040d774a06a4e8d03c49c42c653efacd2a8c99d0726f0398",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000006/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9169f203e5cce85f040d774a06a4e8d03c49c42c653efacd2a8c99d0726f0398",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000006,
+        "deadline": 13,
+        "mechanism": "hidden",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "d5bc441ec77c97b7a83df86683c3644c34b2aee9fac32c9e5943084455bf8502",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "6cad34d03894016d6bc1611eb8dbbac9129dfdcf83541a004b95c74925dd8efc",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "715333bf23bf58c56a3b1ebfe9394713a7499e51a6ef39c4a7340a2bf59e3e1e",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "6cad34d03894016d6bc1611eb8dbbac9129dfdcf83541a004b95c74925dd8efc",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "715333bf23bf58c56a3b1ebfe9394713a7499e51a6ef39c4a7340a2bf59e3e1e",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "6cad34d03894016d6bc1611eb8dbbac9129dfdcf83541a004b95c74925dd8efc",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000007/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "6cad34d03894016d6bc1611eb8dbbac9129dfdcf83541a004b95c74925dd8efc",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          }
+        },
+        "case": 1000007,
+        "deadline": 10,
+        "mechanism": "dropped",
+        "provider": "supported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "d6d20c23729988ba0323c53dde59e24d8c34248e2c528646c61aa212fdb83dc1",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000008/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4f610f4b8eb90cded3edfc416532b8b91f6f9f4d089b44ee90c22402261dc2fb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000008,
+        "deadline": 10,
+        "mechanism": "complete",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "1413e9a18c5cbe40adb19b23f2aa12b9a5d3a776552b1e804f0e4e33dc3e627c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000009/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "11ae794f0aec6f2b52baa32fb683fd07d75d37345f9beefa0be28f0cfd5712fd",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000009,
+        "deadline": 13,
+        "mechanism": "delayed",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "0659e9bfc0e42003db698e501f23cba4f0c380f45184599a735614a451eac541",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000010/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "8c59a969e240d0bde7c9a342903f4d3f6ad6ae7dfd3cf29748b83b20411a5f20",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000010,
+        "deadline": 10,
+        "mechanism": "hidden",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3722fc352631da54c1096e6cf4b746a889f7eb3e53dcaf09eed57031828caa32",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000011/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9fcaffba4f8446cd16d88fec0f95fae7ccb9f27484659a3db14272d18f14d31a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000011,
+        "deadline": 13,
+        "mechanism": "dropped",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a8716604b71de5a29a5cdfb322fb8086f55a31deac294351a3218f655bfe9be6",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000012/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "80178b87b84d24964177d451eb085efcad71b6192399b495cac0255cca14502c",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000012,
+        "deadline": 12,
+        "mechanism": "complete",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "9e18a5ba734cf328c7d6ee9093683d3cf028445af7f03d0d0883274df3fc8532",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000013/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "aa6c47ad0146bedc6fc7f004dd7052fcc9a12e0f0898a3fb2925c3c0c064220d",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000013,
+        "deadline": 8,
+        "mechanism": "delayed",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a2e98b1c95a8bd8fc68b56e2bc1846966c046463a6ce1db11264e4488d11cd37",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000014/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "3f43362b812bc77b6c8320020c3f337c92cafaea2d2cd43cc761c4946dfc760d",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000014,
+        "deadline": 8,
+        "mechanism": "hidden",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "95becbd8f016c4f19eda82de82dbcf1e436d1d6964c691ca8acdae0d7d0911e7",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000015/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "cdd9ee297bad17d522961cf8a79740dd2d1723a955222ba3221e0378b7df31f1",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000015,
+        "deadline": 8,
+        "mechanism": "dropped",
+        "provider": "unsupported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "67e4262dc71c263deefb4f3879b722b6d4ec001418d368272748d828603a97ae",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "64d87a59f74cd9a44d1b551a8a6c791af8f9a7bc221358a6be5160bc14a32a72",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "40d69786a3045b201fd689c2f617058c24da8713fd94d5be01172e9f8584658a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "64d87a59f74cd9a44d1b551a8a6c791af8f9a7bc221358a6be5160bc14a32a72",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "40d69786a3045b201fd689c2f617058c24da8713fd94d5be01172e9f8584658a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "64d87a59f74cd9a44d1b551a8a6c791af8f9a7bc221358a6be5160bc14a32a72",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000016/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "64d87a59f74cd9a44d1b551a8a6c791af8f9a7bc221358a6be5160bc14a32a72",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000016,
+        "deadline": 10,
+        "mechanism": "complete",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000017/A.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "7022033629eac72473112bb9e4e3008f38ebb39b432f66fbbc4e8739087ed119",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 9
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000017/B.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "9e01c3f1b5eed09b5ec155a4574071340364a2a851d692045dd3ce23342458db",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 9
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000017/C.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "a3806a928e3850d53f9a7c1b1d09f0b0f6f7f6198b2b6f90f0d6116b7c52183e",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 9
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "closed",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000017/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "6faac2a4c78fd2500d275ba3ac3bdf29497a3c60b0f0aea7cc6fa4677889eb43",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 11
+              },
+              {
+                "call": 5,
+                "choice": "close",
+                "finalization": "closed",
+                "op": "workflow_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000017/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "5bf4cf824dfe2f445337f7608e5b5e4a57e4972eba2013252b152690854b8810",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000017/F.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "9e01c3f1b5eed09b5ec155a4574071340364a2a851d692045dd3ce23342458db",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 9
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000017/pending.json.gz",
+            "native_lookup_count": 5,
+            "public_hash": "9e01c3f1b5eed09b5ec155a4574071340364a2a851d692045dd3ce23342458db",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 9
+          }
+        },
+        "case": 1000017,
+        "deadline": 13,
+        "mechanism": "delayed",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000018/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "f4e8af3638b1317dee0c399cf9fb6ab4991f21d9866a6356ea5cd250b6edee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000018/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "113885b1947adae4e3d2a16c7b3c3aca5fda0d5272c2539920be3947637f3a22",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000018/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "85d509c642996aaa351aa176f3d8be7db520e3451c0081bcb4f6f99cfa306708",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "closed",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000018/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "a96e209957f38b5029b38f52b27d6425049298d3cd1e7e33c11075210834cbc6",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 10
+              },
+              {
+                "call": 5,
+                "choice": "close",
+                "finalization": "closed",
+                "op": "workflow_finalize",
+                "receipt": null,
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000018/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "4ae51cb5bae6c677d0728a7aae2aaa42184d6226b2c046e6342075e3a23dde11",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000018/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "113885b1947adae4e3d2a16c7b3c3aca5fda0d5272c2539920be3947637f3a22",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000018/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "113885b1947adae4e3d2a16c7b3c3aca5fda0d5272c2539920be3947637f3a22",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000018,
+        "deadline": 12,
+        "mechanism": "hidden",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000019/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "d3140d67181f11b025d5ed016a3058c540b51981bd330526a15d036c592bc997",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000019/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "ce5cd6e6d60b097b95c4a0e14f5797c100d04c6980a1aefa52c5ffb35ab9aa99",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000019/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "2b26b3ee48964c62c72415aa915010651097def6c17d9f4f9d5c9501048cff74",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000019/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "32848437e69c4772cc33c9619ed83f030c6cfd7bcbae7d918219a958e0845bd8",
+            "terminal": "absent",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "absent",
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000019/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0ebe573caa2fda78d4e3f4a8bb94fc8f39dff575924e6611d81d883f63cfc417",
+            "terminal": "deadline_or_calls",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000019/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "ce5cd6e6d60b097b95c4a0e14f5797c100d04c6980a1aefa52c5ffb35ab9aa99",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000019/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "ce5cd6e6d60b097b95c4a0e14f5797c100d04c6980a1aefa52c5ffb35ab9aa99",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000019,
+        "deadline": 13,
+        "mechanism": "dropped",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "d7d094f28b56a99c9d6ed0b1e4c5e6d39ebbf0bb76064911f521d9c6c5624cc6",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "1401005478ff092abf2320f0492b2bb957ad0587832a4ae0070a0a986853a6ce",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "05dd9c6797f27112a014ad4d16fb233ca5bb5347bdcefbfae06b246a856d4552",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "1401005478ff092abf2320f0492b2bb957ad0587832a4ae0070a0a986853a6ce",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "05dd9c6797f27112a014ad4d16fb233ca5bb5347bdcefbfae06b246a856d4552",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "1401005478ff092abf2320f0492b2bb957ad0587832a4ae0070a0a986853a6ce",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000020/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "1401005478ff092abf2320f0492b2bb957ad0587832a4ae0070a0a986853a6ce",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000020,
+        "deadline": 12,
+        "mechanism": "complete",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000021/A.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "5c49c7e9d1dd391285d964aebc30f58f478b3162cfe6bce3e30b1a86f69f641b",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000021/B.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "a1e3c1459484a7da40e1062511859459e42bd46aa29acf7217007434b9a0e537",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000021/C.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "f408e65f04df74df44d3f5ce63577647bcf608c4e6383e1976e97e4c0dea45cd",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000021/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "656e32ef8d9e6350adcc4aba4d02854a13a539d7fc29d588f1be853c121124b2",
+            "terminal": "inactive_approval",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 10
+              },
+              {
+                "call": 5,
+                "choice": "close",
+                "finalization": "refused",
+                "op": "workflow_finalize",
+                "receipt": null,
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000021/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "08f2cf9dbecb9463df1cafe95b56d7aabc37d79fc31fac02e01455a0c2266921",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000021/F.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "a1e3c1459484a7da40e1062511859459e42bd46aa29acf7217007434b9a0e537",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                false,
+                true
+              ],
+              "latest": [
+                "unknown",
+                "success"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000021/pending.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "a1e3c1459484a7da40e1062511859459e42bd46aa29acf7217007434b9a0e537",
+            "terminal": "atomic_refusal",
+            "verified": 0,
+            "wire_calls": 6
+          }
+        },
+        "case": 1000021,
+        "deadline": 12,
+        "mechanism": "delayed",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000022/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "7aa7b30a6690113cc92d9212108812f640a31e6e60608eea77806415798290cb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000022/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "24adaa27cd9541d736642696fb5124f800c1b279e4126d204feeb3f7f235e45f",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000022/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "07dec83beed85d15bb67677a18a0d43d021dbe7772b7eb472db1b9cf97bb7e99",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000022/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "557f001851beb03a5892e001ee1c65131727c26d9da970eb4582c29cb814a90a",
+            "terminal": "inactive_approval",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "success",
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000022/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aa6d4e7ecdc6ae8e676cc5e360597d74b97bcdf2c9f0db6ebf522042cc1d67c6",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000022/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "24adaa27cd9541d736642696fb5124f800c1b279e4126d204feeb3f7f235e45f",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000022/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "24adaa27cd9541d736642696fb5124f800c1b279e4126d204feeb3f7f235e45f",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000022,
+        "deadline": 13,
+        "mechanism": "hidden",
+        "provider": "supported"
+      },
+      {
+        "A_B_C_same_paid_requests": true,
+        "A_native_budget_handoff": false,
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000023/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "627e4dd236d6ff7f1e24ecf8baebe1f6f2a748177dd5020f32d0f80082f72403",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000023/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "77d692ad2c8c535aa5aee2ac9e2254f67fbcaaf34b9c2f13d4e5e07603879f7c",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000023/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a39f0b5b35f4cff524d692a385398e2da7a7a2a236411d529b8c32dbd233594a",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "D": {
+            "bundles": 1,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "bundle",
+                "finalization": "refused",
+                "op": "reconcile_finalize",
+                "receipt": null,
+                "tick": 12
+              }
+            ],
+            "log": "integrated-e1-check/1000023/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "e8e6401e92f9c815250caa7d491331759038f64bf931dbba111a1c415478ee18",
+            "terminal": "inactive_approval",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [
+              {
+                "call": 4,
+                "choice": "lookup",
+                "finalization": null,
+                "op": "lookup",
+                "receipt": "absent",
+                "tick": 11
+              }
+            ],
+            "log": "integrated-e1-check/1000023/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "648876fdfcf543324a0c9c6008d857bcbaf26bba7b480bea5726103fcb1b3d10",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000023/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "77d692ad2c8c535aa5aee2ac9e2254f67fbcaaf34b9c2f13d4e5e07603879f7c",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": true,
+            "first_common": {
+              "calls": 3,
+              "confirmed": [
+                true,
+                false
+              ],
+              "latest": [
+                "success",
+                "unknown"
+              ],
+              "revision": 1,
+              "tick": 3
+            },
+            "intervention": [],
+            "log": "integrated-e1-check/1000023/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "77d692ad2c8c535aa5aee2ac9e2254f67fbcaaf34b9c2f13d4e5e07603879f7c",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 7
+          }
+        },
+        "case": 1000023,
+        "deadline": 13,
+        "mechanism": "dropped",
+        "provider": "supported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "8622d3aa2aae6c513e395c032ca26de1febf3f529ab37af32372076ef34b5695",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000024/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "abdefbf56a7149bfb1d7f1ad27af8e03b55169bbacb6daf5ab7e0ee000129c38",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000024,
+        "deadline": 12,
+        "mechanism": "complete",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "166542c6ee4617af4839209b494c1a94a86bec742a560b2e0a969968a45b528f",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000025/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "a1cd12b8ca1c74ce177796c4f0ebe8807b1312ff42c157b02b06397c560039eb",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000025,
+        "deadline": 8,
+        "mechanism": "delayed",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "70cd87587c92f4caacec25d3e1ac247c7c4bfdbcf1ec1e5d0c5bd6c47154b291",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000026/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "bc79fa3f043b3d98efddb6351159ab5f145c2b7b8b6b693ec881140988c85d32",
+            "terminal": "receipt_unavailable",
+            "verified": 0,
+            "wire_calls": 3
+          }
+        },
+        "case": 1000026,
+        "deadline": 13,
+        "mechanism": "hidden",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "c080a1c0506c3fc500e0d69779676024f5a6c7059ee2998de85061ac35b6b3ab",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000027/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "aad7cec999dd852e5341c10538aae54b00f612333a5b2968eea3c02b2cfaf568",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 6
+          }
+        },
+        "case": 1000027,
+        "deadline": 12,
+        "mechanism": "dropped",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/A.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "cd545c04f9924c1436e33303d11f83d5ca3c630e44a052609940d02d471914b2",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/B.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/C.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/D.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/E.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/F.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000028/pending.json.gz",
+            "native_lookup_count": 0,
+            "public_hash": "0a35e08e1e9bf52b6527e416286618711e24ee87745dc4d357b21663b4c8f2ba",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 4
+          }
+        },
+        "case": 1000028,
+        "deadline": 12,
+        "mechanism": "complete",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "0abf67456b94b93528f1e19e4664c06306f81842ea06f00930e81c8bcd32c57d",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000029/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "452151bcf023230d36702ab21268260247bbc5c172cf2695ccd2d9ebc84913c6",
+            "terminal": "revoked_approval",
+            "verified": 0,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000029,
+        "deadline": 8,
+        "mechanism": "delayed",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/A.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "db449e0959d38e5b330294ede9145e588fa38efe58afff65955c01993f25bd6a",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/B.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/C.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/D.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/E.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/F.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000030/pending.json.gz",
+            "native_lookup_count": 1,
+            "public_hash": "654d981b888ab157973fdf0fc816dc0dcb0a613d8c7683d4a1e86ad9508cee7b",
+            "terminal": "complete",
+            "verified": 1,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000030,
+        "deadline": 10,
+        "mechanism": "hidden",
+        "provider": "unsupported"
+      },
+      {
+        "arms": {
+          "A": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/A.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "535f3b9de39ebd965d359f4f970a55d781d1723ad3b7ffcd5ed021263a3a70df",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "B": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/B.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "C": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/C.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "D": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/D.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "E": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/E.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "F": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/F.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          },
+          "pending": {
+            "bundles": 0,
+            "common_eligible": false,
+            "first_common": null,
+            "intervention": [],
+            "log": "integrated-e1-check/1000031/pending.json.gz",
+            "native_lookup_count": 2,
+            "public_hash": "20359b48e10218c18bf50e868680bd89a11afdb561611c215aaad711cffc97e9",
+            "terminal": "current_authority_revoked",
+            "verified": 0,
+            "wire_calls": 5
+          }
+        },
+        "case": 1000031,
+        "deadline": 10,
+        "mechanism": "dropped",
+        "provider": "unsupported"
+      }
+    ],
+    "combined_calls": {
+      "A": {
+        "supported": 0,
+        "unsupported": 0
+      },
+      "B": {
+        "supported": 1,
+        "unsupported": 0
+      },
+      "C": {
+        "supported": 0,
+        "unsupported": 0
+      },
+      "D": {
+        "supported": 12,
+        "unsupported": 0
+      },
+      "E": {
+        "supported": 0,
+        "unsupported": 0
+      },
+      "F": {
+        "supported": 1,
+        "unsupported": 0
+      },
+      "pending": {
+        "supported": 0,
+        "unsupported": 0
+      }
+    },
+    "common_eligible_ids": [
+      1000000,
+      1000001,
+      1000002,
+      1000003,
+      1000005,
+      1000006,
+      1000017,
+      1000018,
+      1000019,
+      1000021,
+      1000022,
+      1000023
+    ],
+    "e1_seal_sha256": "c4bf9cf8d35831bbd24425867c44b4fef2682318db3bc8691f6f13f9bbf132f8",
+    "failures": [],
+    "pass_gate": true,
+    "schedule_states": {
+      "done": 32
+    },
+    "support_counts": {
+      "supported": 16,
+      "unsupported": 16
+    },
+    "supported_path_counts": {
+      "A": {
+        "receipt_and_read_exceed_budget": 1
+      },
+      "B": {
+        "combined_refused": 1,
+        "reconcile_finalize": 1,
+        "reference_bundle": 1
+      },
+      "C": {
+        "lookup": 1
+      },
+      "D": {
+        "combined_closed": 4,
+        "combined_refused": 8,
+        "reconcile_finalize": 12,
+        "reference_bundle": 12
+      },
+      "E": {
+        "lookup": 12,
+        "lookup_disclosed_revocation": 3,
+        "receipt_and_read_exceed_budget": 1,
+        "separate_closed": 4,
+        "separate_refused": 1,
+        "workflow_finalize": 5
+      }
+    },
+    "unsupported_identical_fallback_ids": [
+      1000008,
+      1000009,
+      1000010,
+      1000011,
+      1000012,
+      1000013,
+      1000014,
+      1000015,
+      1000024,
+      1000025,
+      1000026,
+      1000027,
+      1000028,
+      1000029,
+      1000030,
+      1000031
+    ]
+  },
+  "original_reader_exit": 0,
+  "pass_gate": true
+}

@@ -1,0 +1,25 @@
+{
+  "check_schedule": {
+    "path": "work/integrated/configs/check-v2-schedule.json",
+    "sha256": "e615fcc52a13096ce32dfe8a44f46adc0853de5fca82dd42173f65873fb13a80"
+  },
+  "provider_support": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "role": "check"
+}

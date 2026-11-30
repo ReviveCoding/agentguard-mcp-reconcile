@@ -1,0 +1,4 @@
+{
+  "role": "check",
+  "provider_support": [true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false]
+}

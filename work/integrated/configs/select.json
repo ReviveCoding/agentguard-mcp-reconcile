@@ -1,0 +1,6 @@
+{
+  "operation": "select",
+  "role": "dev",
+  "training": "runs/integrated-e3-dev-targets",
+  "model": "runs/integrated-e3-fit"
+}

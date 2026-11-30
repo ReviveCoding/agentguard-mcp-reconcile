@@ -1,0 +1,417 @@
+{
+  "aux": {
+    "constant_train_prior_brier": [
+      0.3977340304319098,
+      0.21386629667520948
+    ],
+    "targeted_process_s17": {
+      "brier": [
+        0.40018614558909027,
+        0.26211957773080585
+      ],
+      "mean_pred_active_when_active": 0.9774964451789856,
+      "mean_pred_active_when_inactive": 0.9712276458740234
+    },
+    "targeted_process_s37": {
+      "brier": [
+        0.3952194432819892,
+        0.24332431920123884
+      ],
+      "mean_pred_active_when_active": 0.9710100889205933,
+      "mean_pred_active_when_inactive": 0.9646937847137451
+    },
+    "targeted_process_s71": {
+      "brier": [
+        0.3905293950740139,
+        0.24431029650495387
+      ],
+      "mean_pred_active_when_active": 0.964070200920105,
+      "mean_pred_active_when_inactive": 0.9577374458312988
+    }
+  },
+  "both_eligible_pairs": 93,
+  "class_counts": {
+    "0": {
+      "eligible": 127,
+      "n": 160,
+      "observed_inactive_at_branch": 0
+    },
+    "1": {
+      "eligible": 93,
+      "n": 160,
+      "observed_inactive_at_branch": 93
+    }
+  },
+  "fresh_embeddings": 27,
+  "identical_full_public_history_pairs": 93,
+  "identical_history_pairs_different_unique_optimum_sets": 69,
+  "mean_hindsight_gap_from_sharing_one_action_on_identical_pairs": 0.008887096774193555,
+  "pairs": 160,
+  "policies": {
+    "fixed_sft_s17": {
+      "0": {
+        "calls": 1104,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5416000000000001,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.003187499999999995,
+        -0.004209374999999993,
+        -0.0022781249999999967
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "fixed_sft_s37": {
+      "0": {
+        "calls": 1107,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5413562500000001,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.003309374999999995,
+        -0.004293749999999992,
+        -0.002409374999999995
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "fixed_sft_s71": {
+      "0": {
+        "calls": 1107,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5413562500000001,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.003309374999999995,
+        -0.004293749999999992,
+        -0.002409374999999995
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "generic_process_s17": {
+      "0": {
+        "calls": 1097,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.54265,
+        "verified": 112
+      },
+      "1": {
+        "calls": 703,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16368125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.002062499999999997,
+        -0.002868749999999995,
+        -0.0013031249999999998
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "generic_process_s37": {
+      "0": {
+        "calls": 1097,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.54265,
+        "verified": 112
+      },
+      "1": {
+        "calls": 703,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16368125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.002062499999999997,
+        -0.002868749999999995,
+        -0.0013031249999999998
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "generic_process_s71": {
+      "0": {
+        "calls": 1110,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5407375,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.0036187499999999957,
+        -0.00464062499999999,
+        -0.002690624999999997
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "native": {
+      "0": {
+        "calls": 1117,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5406437500000001,
+        "verified": 112
+      },
+      "1": {
+        "calls": 715,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16518125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.0038156249999999918,
+        -0.004809374999999989,
+        -0.0028874999999999942
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "outcome_s17": {
+      "0": {
+        "calls": 1102,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.52765,
+        "verified": 110
+      },
+      "1": {
+        "calls": 721,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16626875000000002,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.010856249999999996,
+        -0.024563203124999995,
+        0.0023632031249999955
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "outcome_s37": {
+      "0": {
+        "calls": 1101,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.52778125,
+        "verified": 110
+      },
+      "1": {
+        "calls": 716,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.1656125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.010462499999999996,
+        -0.024168749999999996,
+        0.0027379687499999995
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "outcome_s71": {
+      "0": {
+        "calls": 1106,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5414687500000002,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.0032531249999999947,
+        -0.00423749999999999,
+        -0.0023531249999999954
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "targeted_process_s17": {
+      "0": {
+        "calls": 1106,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5414687500000002,
+        "verified": 112
+      },
+      "1": {
+        "calls": 712,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.1650125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.0033187499999999953,
+        -0.004303124999999994,
+        -0.0024091406249999994
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "targeted_process_s37": {
+      "0": {
+        "calls": 1084,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5375875000000001,
+        "verified": 111
+      },
+      "1": {
+        "calls": 693,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16233125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.003918749999999997,
+        -0.010650234374999998,
+        0.00015937500000000183
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "targeted_process_s71": {
+      "0": {
+        "calls": 1107,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5413562500000001,
+        "verified": 112
+      },
+      "1": {
+        "calls": 711,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.16488125,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        -0.003309374999999995,
+        -0.004293749999999992,
+        -0.002409374999999995
+      ],
+      "same_actions_on_identical_pairs": 93
+    },
+    "tuned_rule": {
+      "0": {
+        "calls": 1065,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": 0.5454812499999999,
+        "verified": 112
+      },
+      "1": {
+        "calls": 691,
+        "duplicate": 0,
+        "false_complete": 0,
+        "inactive_submit": 0,
+        "invalid": 0,
+        "utility": -0.1623875,
+        "verified": 0
+      },
+      "paired_utility_vs_rule": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "same_actions_on_identical_pairs": 93
+    }
+  },
+  "same_public_state_opposite_authority_pairs": 93
+}

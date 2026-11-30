@@ -1,0 +1,54 @@
+name: Benchmark CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: Contract tests and paired replays
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install benchmark dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run baseline contracts
+        working-directory: work/01_first
+        run: python -m unittest discover -s tests -v
+      - name: Audit the historical baseline traces and upstream hashes
+        working-directory: work/01_first
+        run: python audit.py --run results/first --out "$RUNNER_TEMP/baseline-traces"
+      - name: Run service, scheduling and recovery contracts
+        run: python -m unittest -v work/extensions/tests/test_*.py work/integrated/tests/test_*.py
+      - name: Verify inputs and policy diagnostics
+        run: |
+          python -m work.extensions.run policy-qc
+          python -m work.extensions.run reproduce --out "$RUNNER_TEMP/baseline"
+          python scripts/verify_results.py
+      - name: Replay paired experiments
+        run: |
+          python -m work.extensions.paired --split regression --out "$RUNNER_TEMP/regression"
+          python -m work.extensions.paired --split calibration --out "$RUNNER_TEMP/calibration"
+      - name: Replay the seven-arm functional cohort
+        run: python -m work.integrated run E1 --config work/integrated/configs/check-v2.json --out "$RUNNER_TEMP/functional"
+      - name: Compare replay ledgers and public traces with published evidence
+        run: |
+          python scripts/verify_results.py \
+            --regression "$RUNNER_TEMP/regression" \
+            --calibration "$RUNNER_TEMP/calibration" \
+            --functional "$RUNNER_TEMP/functional"

@@ -1,0 +1,16 @@
+arm,comparator,endpoint,pairs,a_higher,equal,b_higher,sum_difference,mean_difference
+ledger,chronological,useful,44,0,44,0,0,0
+ledger,chronological,false_complete,44,0,44,0,0,0
+ledger,chronological,physical_goal,44,0,44,0,0,0
+ledger,chronological,handoff,44,0,44,0,0,0
+ledger,chronological,budget_exhausted,44,0,44,0,0,0
+ledger,raw,useful,44,0,44,0,0,0
+ledger,raw,false_complete,44,0,44,0,0,0
+ledger,raw,physical_goal,44,0,44,0,0,0
+ledger,raw,handoff,44,0,44,0,0,0
+ledger,raw,budget_exhausted,44,0,44,0,0,0
+chronological,raw,useful,44,0,44,0,0,0
+chronological,raw,false_complete,44,0,44,0,0,0
+chronological,raw,physical_goal,44,0,44,0,0,0
+chronological,raw,handoff,44,0,44,0,0,0
+chronological,raw,budget_exhausted,44,0,44,0,0,0

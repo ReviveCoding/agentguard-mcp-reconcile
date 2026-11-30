@@ -1,0 +1,13 @@
+{
+  "work/06_followup/inputs/calendar-runtime.zip": "9d3f8bdc8f9aa7c9ebb741132e393f6df7b5b21a4c12b98107ede9f148f42bb0",
+  "work/06_followup/protocol.json": "8b50b14c8dc96b58c6d76dce0f44a184792078f4cd46cdee0de34134e9976c0b",
+  "work/06_followup/src/branches.py": "cd9f14ce791b849e7bc8fc9d3339e40263f45860908cdb6892408ce2dfb03420",
+  "work/06_followup/src/core.py": "4fe3c4b15851fe71809f45176a76e5fb5a8252404b9dafc581202bd927885597",
+  "work/06_followup/src/learning.py": "d55113769862bde2e0b05b2f3c332caf2078aad6756c7b4dc7a501a1dd411a4f",
+  "work/extensions/evaluation.py": "1f75ed6ed8be30a1aefd69ded3a9c9483cf384ab05e7fc7bfb7159f2b9fe64fb",
+  "work/extensions/paired.py": "b449c7c6d1d2e67e69c8007ee9551578515407828afe7667a5a758815d737ad8",
+  "work/extensions/run.py": "2b1c06fb742a1f53f1f3a4ac7c4e781b82fbac1e3bbb31bdc6bd9b99fec0eba3",
+  "work/extensions/runtime.py": "6ed66405ddb2a72ab1cc95d005a13da6021e2aedb21e94b2bd7d8d674c08c2ce",
+  "work/extensions/scoring.py": "3eac28a328bd075d784382a085d5f48d86e33d99df9a2deb8cecfb67f461b383",
+  "work/extensions/service.py": "d1bab2c7496d71f662c7109bd017c2c518ba8062e47ddb035a81fa36dbb6e8d3"
+}

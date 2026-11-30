@@ -1,0 +1,17 @@
+{
+  "status": "exploratory follow-up after the primary experiment",
+  "revocation_stress": {
+    "reason": "No held-out discretionary branch showed inactive approval in the primary cohort.",
+    "new_seed": 994607, "pairs": 160, "new_profiles_begin": 91900,
+    "contrast": "Same native SQLite world, approvals retained versus silently revoked at the intervention tick. All other case inputs equal.",
+    "models": "all 12 previously trained Qwen adapters, baseline controller and dev-selected rule, no fitting",
+    "uncertainty_unit": "original schedule and its revocation twin, equal weights"
+  },
+  "wait_followup": {
+    "reason": "First native microbenchmark showed definitive response latency under lost notifications.",
+    "repeats": 6, "concurrency": [8, 24], "deadline_ms": 300, "fallback_ms": 150,
+    "modes": ["3ms polling", "notification with deadline reconciliation", "notification with midpoint and deadline reconciliation"],
+    "sensitivity_order_seed": 130217, "commit_audit_order_seed": 33229,
+    "stress_publish_targets_ms": [32, 197]
+  }
+}

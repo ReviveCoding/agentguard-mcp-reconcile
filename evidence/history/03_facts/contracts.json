@@ -1,0 +1,24 @@
+{
+  "tests": {
+    "legacy": 17,
+    "first_confirmation": 17
+  },
+  "historical": {
+    "prior_rule": {
+      "decision_prefixes": 4824,
+      "different_labels": 0,
+      "identical_responses": 4032,
+      "changed_scores": 0,
+      "episodes": 792,
+      "useful": 540
+    },
+    "prior_model": {
+      "identical_responses": 1584,
+      "decision_prefixes": 1452,
+      "different_labels": 0,
+      "changed_scores": 0,
+      "episodes": 132,
+      "useful": 0
+    }
+  }
+}

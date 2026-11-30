@@ -1,0 +1,17 @@
+field,correct,total
+full,0,88
+phase,46,88
+revision,62,88
+lookup,0,88
+key,1,176
+outcome,12,176
+first_success,0,176
+last_read,3,176
+match,14,176
+queries,0,176
+key_when_present,1,152
+outcome_when_present,12,152
+first_success_when_present,0,134
+read_when_present,3,176
+match_when_present,6,168
+n_query_when_present,0,16

@@ -1,0 +1,3539 @@
+{
+  "reference": "tuned_rule",
+  "results": {
+    "fixed_sft_s17|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 44,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "fixed_sft_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 44,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "fixed_sft_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "fixed_sft_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 14,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "fixed_sft_s37|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 27,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "fixed_sft_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 27,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "fixed_sft_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 16,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "fixed_sft_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 11,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "fixed_sft_s71|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "fixed_sft_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "fixed_sft_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 29,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "fixed_sft_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 14,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "generic_process_s17|actual_opportunities": {
+      "actions": {
+        "owner": 13,
+        "receipt": 109,
+        "replay": 36,
+        "wait": 35
+      },
+      "calls": 1434,
+      "cost_sensitivity": [
+        -0.014582901554404141,
+        -0.01755958549222798,
+        -0.02351295336787565
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.3404559585492228,
+      "n": 193,
+      "receipt_checks": 656,
+      "reward_difference": [
+        -0.017559585492227973,
+        -0.034523445595854914,
+        -0.0054295336787564775
+      ],
+      "ticks": 1586,
+      "verified": 102,
+      "win": 0
+    },
+    "generic_process_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 13,
+        "receipt": 109,
+        "replay": 36,
+        "wait": 35
+      },
+      "calls": 1670,
+      "cost_sensitivity": [
+        -0.011727083333333329,
+        -0.014120833333333336,
+        -0.018908333333333336
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.38397916666666665,
+      "n": 240,
+      "receipt_checks": 691,
+      "reward_difference": [
+        -0.014120833333333326,
+        -0.027746354166666654,
+        -0.004358229166666663
+      ],
+      "ticks": 1822,
+      "verified": 134,
+      "win": 0
+    },
+    "generic_process_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 4,
+        "receipt": 61,
+        "replay": 13,
+        "wait": 20
+      },
+      "calls": 859,
+      "cost_sensitivity": [
+        -0.020525000000000005,
+        -0.023050000000000005,
+        -0.0281
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 22,
+      "mean_reward": 0.33475,
+      "n": 120,
+      "receipt_checks": 426,
+      "reward_difference": [
+        -0.023049999999999994,
+        -0.04990062500000001,
+        -0.004824999999999996
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "generic_process_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 9,
+        "receipt": 48,
+        "replay": 23,
+        "wait": 15
+      },
+      "calls": 811,
+      "cost_sensitivity": [
+        -0.0029291666666666585,
+        -0.0051916666666666665,
+        -0.009716666666666674
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 8,
+      "mean_reward": 0.4332083333333333,
+      "n": 120,
+      "receipt_checks": 265,
+      "reward_difference": [
+        -0.0051916666666666535,
+        -0.00934208333333332,
+        -0.0012743749999999973
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "generic_process_s37|actual_opportunities": {
+      "actions": {
+        "owner": 13,
+        "receipt": 106,
+        "replay": 35,
+        "wait": 39
+      },
+      "calls": 1436,
+      "cost_sensitivity": [
+        -0.014761658031088079,
+        -0.017917098445595855,
+        -0.0242279792746114
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 13,
+      "mean_reward": 0.3400984455958549,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017917098445595848,
+        -0.03489132124352331,
+        -0.005803108808290145
+      ],
+      "ticks": 1592,
+      "verified": 102,
+      "win": 0
+    },
+    "generic_process_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 13,
+        "receipt": 106,
+        "replay": 35,
+        "wait": 39
+      },
+      "calls": 1672,
+      "cost_sensitivity": [
+        -0.011870833333333329,
+        -0.014408333333333335,
+        -0.019483333333333335
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 13,
+      "mean_reward": 0.38369166666666665,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014408333333333327,
+        -0.02798458333333333,
+        -0.00460406249999999
+      ],
+      "ticks": 1828,
+      "verified": 134,
+      "win": 0
+    },
+    "generic_process_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 4,
+        "receipt": 61,
+        "replay": 12,
+        "wait": 21
+      },
+      "calls": 859,
+      "cost_sensitivity": [
+        -0.020550000000000002,
+        -0.023100000000000002,
+        -0.028199999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 12,
+      "mean_reward": 0.3347,
+      "n": 120,
+      "receipt_checks": 426,
+      "reward_difference": [
+        -0.023099999999999996,
+        -0.049975624999999996,
+        -0.004874999999999996
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "generic_process_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 9,
+        "receipt": 45,
+        "replay": 23,
+        "wait": 18
+      },
+      "calls": 813,
+      "cost_sensitivity": [
+        -0.003191666666666658,
+        -0.005716666666666668,
+        -0.010766666666666673
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 1,
+      "mean_reward": 0.4326833333333333,
+      "n": 120,
+      "receipt_checks": 268,
+      "reward_difference": [
+        -0.0057166666666666555,
+        -0.009883749999999988,
+        -0.001732916666666661
+      ],
+      "ticks": 893,
+      "verified": 72,
+      "win": 0
+    },
+    "generic_process_s71|actual_opportunities": {
+      "actions": {
+        "owner": 14,
+        "receipt": 106,
+        "replay": 43,
+        "wait": 30
+      },
+      "calls": 1438,
+      "cost_sensitivity": [
+        -0.014683937823834195,
+        -0.017761658031088087,
+        -0.023917098445595857
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 24,
+      "mean_reward": 0.34025388601036266,
+      "n": 193,
+      "receipt_checks": 655,
+      "reward_difference": [
+        -0.017761658031088073,
+        -0.0346901554404145,
+        -0.005683678756476675
+      ],
+      "ticks": 1585,
+      "verified": 102,
+      "win": 0
+    },
+    "generic_process_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 14,
+        "receipt": 106,
+        "replay": 43,
+        "wait": 30
+      },
+      "calls": 1674,
+      "cost_sensitivity": [
+        -0.01180833333333333,
+        -0.014283333333333337,
+        -0.019233333333333335
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 24,
+      "mean_reward": 0.38381666666666664,
+      "n": 240,
+      "receipt_checks": 690,
+      "reward_difference": [
+        -0.014283333333333325,
+        -0.027921458333333326,
+        -0.004524895833333328
+      ],
+      "ticks": 1821,
+      "verified": 134,
+      "win": 0
+    },
+    "generic_process_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 4,
+        "receipt": 61,
+        "replay": 13,
+        "wait": 20
+      },
+      "calls": 859,
+      "cost_sensitivity": [
+        -0.020525000000000005,
+        -0.023050000000000005,
+        -0.0281
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 21,
+      "mean_reward": 0.33475,
+      "n": 120,
+      "receipt_checks": 426,
+      "reward_difference": [
+        -0.023049999999999994,
+        -0.04990062500000001,
+        -0.004824999999999996
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "generic_process_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 10,
+        "receipt": 45,
+        "replay": 30,
+        "wait": 10
+      },
+      "calls": 815,
+      "cost_sensitivity": [
+        -0.0030916666666666592,
+        -0.00551666666666667,
+        -0.010366666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 3,
+      "mean_reward": 0.4328833333333334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005516666666666654,
+        -0.009633333333333317,
+        -0.001574583333333326
+      ],
+      "ticks": 887,
+      "verified": 72,
+      "win": 0
+    },
+    "native|actual_opportunities": {
+      "actions": {
+        "native": 193
+      },
+      "calls": 1465,
+      "cost_sensitivity": [
+        -0.015523316062176164,
+        -0.019440414507772025,
+        -0.027274611398963738
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.33857512953367874,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.019440414507772,
+        -0.03635297927461138,
+        -0.007564766839378222
+      ],
+      "ticks": 1583,
+      "verified": 102,
+      "win": 0
+    },
+    "native|all": {
+      "actions": {
+        "native": 240
+      },
+      "calls": 1701,
+      "cost_sensitivity": [
+        -0.01248333333333333,
+        -0.015633333333333336,
+        -0.02193333333333334
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.3824666666666667,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.01563333333333332,
+        -0.029379270833333315,
+        -0.006045729166666653
+      ],
+      "ticks": 1819,
+      "verified": 134,
+      "win": 0
+    },
+    "native|seen_capability_new_timing": {
+      "actions": {
+        "native": 120
+      },
+      "calls": 879,
+      "cost_sensitivity": [
+        -0.021575000000000004,
+        -0.025150000000000006,
+        -0.0323
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.33265,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.02514999999999999,
+        -0.051875,
+        -0.006899999999999991
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "native|unseen_capability": {
+      "actions": {
+        "native": 120
+      },
+      "calls": 822,
+      "cost_sensitivity": [
+        -0.003391666666666661,
+        -0.0061166666666666696,
+        -0.011566666666666673
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.43228333333333335,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.006116666666666646,
+        -0.009391666666666638,
+        -0.002999999999999983
+      ],
+      "ticks": 885,
+      "verified": 72,
+      "win": 0
+    },
+    "outcome_s17|actual_opportunities": {
+      "actions": {
+        "owner": 12,
+        "receipt": 111,
+        "replay": 38,
+        "wait": 32
+      },
+      "calls": 1437,
+      "cost_sensitivity": [
+        -0.014676165803108807,
+        -0.01774611398963731,
+        -0.0238860103626943
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.3402694300518135,
+      "n": 193,
+      "receipt_checks": 656,
+      "reward_difference": [
+        -0.017746113989637297,
+        -0.03473575129533678,
+        -0.005647150259067355
+      ],
+      "ticks": 1586,
+      "verified": 102,
+      "win": 0
+    },
+    "outcome_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 12,
+        "receipt": 111,
+        "replay": 38,
+        "wait": 32
+      },
+      "calls": 1673,
+      "cost_sensitivity": [
+        -0.011802083333333328,
+        -0.014270833333333335,
+        -0.019208333333333334
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.38382916666666667,
+      "n": 240,
+      "receipt_checks": 691,
+      "reward_difference": [
+        -0.014270833333333325,
+        -0.027826041666666662,
+        -0.0045289583333333275
+      ],
+      "ticks": 1822,
+      "verified": 134,
+      "win": 0
+    },
+    "outcome_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 63,
+        "replay": 12,
+        "wait": 20
+      },
+      "calls": 860,
+      "cost_sensitivity": [
+        -0.020612500000000002,
+        -0.023225000000000003,
+        -0.028449999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 23,
+      "mean_reward": 0.334575,
+      "n": 120,
+      "receipt_checks": 427,
+      "reward_difference": [
+        -0.023224999999999992,
+        -0.050001250000000004,
+        -0.004999999999999995
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "outcome_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 9,
+        "receipt": 48,
+        "replay": 26,
+        "wait": 12
+      },
+      "calls": 813,
+      "cost_sensitivity": [
+        -0.002991666666666659,
+        -0.0053166666666666675,
+        -0.009966666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 13,
+      "mean_reward": 0.4330833333333333,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005316666666666654,
+        -0.00941666666666665,
+        -0.0013749999999999886
+      ],
+      "ticks": 887,
+      "verified": 72,
+      "win": 0
+    },
+    "outcome_s37|actual_opportunities": {
+      "actions": {
+        "owner": 10,
+        "receipt": 109,
+        "replay": 41,
+        "wait": 33
+      },
+      "calls": 1434,
+      "cost_sensitivity": [
+        -0.014536269430051811,
+        -0.017466321243523316,
+        -0.023326424870466326
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.34054922279792743,
+      "n": 193,
+      "receipt_checks": 654,
+      "reward_difference": [
+        -0.017466321243523306,
+        -0.03443018134715026,
+        -0.0053211139896373015
+      ],
+      "ticks": 1584,
+      "verified": 102,
+      "win": 0
+    },
+    "outcome_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 10,
+        "receipt": 109,
+        "replay": 41,
+        "wait": 33
+      },
+      "calls": 1670,
+      "cost_sensitivity": [
+        -0.01168958333333333,
+        -0.014045833333333336,
+        -0.018758333333333335
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.3840541666666667,
+      "n": 240,
+      "receipt_checks": 689,
+      "reward_difference": [
+        -0.014045833333333325,
+        -0.02763864583333333,
+        -0.004303854166666666
+      ],
+      "ticks": 1820,
+      "verified": 134,
+      "win": 0
+    },
+    "outcome_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 61,
+        "replay": 13,
+        "wait": 21
+      },
+      "calls": 858,
+      "cost_sensitivity": [
+        -0.020462500000000005,
+        -0.022925000000000004,
+        -0.027849999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 16,
+      "mean_reward": 0.33487500000000003,
+      "n": 120,
+      "receipt_checks": 425,
+      "reward_difference": [
+        -0.022924999999999994,
+        -0.049800625,
+        -0.004699999999999993
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "outcome_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 7,
+        "receipt": 48,
+        "replay": 28,
+        "wait": 12
+      },
+      "calls": 812,
+      "cost_sensitivity": [
+        -0.002916666666666659,
+        -0.0051666666666666675,
+        -0.009666666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 9,
+      "mean_reward": 0.4332333333333333,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005166666666666654,
+        -0.009308333333333314,
+        -0.0012331249999999847
+      ],
+      "ticks": 886,
+      "verified": 72,
+      "win": 0
+    },
+    "outcome_s71|actual_opportunities": {
+      "actions": {
+        "owner": 11,
+        "receipt": 109,
+        "replay": 42,
+        "wait": 31
+      },
+      "calls": 1436,
+      "cost_sensitivity": [
+        -0.014598445595854917,
+        -0.017590673575129535,
+        -0.023575129533678754
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.34042487046632125,
+      "n": 193,
+      "receipt_checks": 654,
+      "reward_difference": [
+        -0.017590673575129525,
+        -0.03453419689119171,
+        -0.005512564766839372
+      ],
+      "ticks": 1584,
+      "verified": 102,
+      "win": 0
+    },
+    "outcome_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 11,
+        "receipt": 109,
+        "replay": 42,
+        "wait": 31
+      },
+      "calls": 1672,
+      "cost_sensitivity": [
+        -0.011739583333333331,
+        -0.014145833333333335,
+        -0.018958333333333337
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.38395416666666665,
+      "n": 240,
+      "receipt_checks": 689,
+      "reward_difference": [
+        -0.014145833333333326,
+        -0.02777583333333333,
+        -0.004408333333333321
+      ],
+      "ticks": 1820,
+      "verified": 134,
+      "win": 0
+    },
+    "outcome_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 61,
+        "replay": 13,
+        "wait": 21
+      },
+      "calls": 858,
+      "cost_sensitivity": [
+        -0.020462500000000005,
+        -0.022925000000000004,
+        -0.027849999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 26,
+      "mean_reward": 0.33487500000000003,
+      "n": 120,
+      "receipt_checks": 425,
+      "reward_difference": [
+        -0.022924999999999994,
+        -0.049800625,
+        -0.004699999999999993
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "outcome_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 8,
+        "receipt": 48,
+        "replay": 29,
+        "wait": 10
+      },
+      "calls": 814,
+      "cost_sensitivity": [
+        -0.0030166666666666593,
+        -0.00536666666666667,
+        -0.010066666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 10,
+      "mean_reward": 0.4330333333333333,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005366666666666654,
+        -0.00944187499999999,
+        -0.0014412499999999987
+      ],
+      "ticks": 886,
+      "verified": 72,
+      "win": 0
+    },
+    "probability_cost|actual_opportunities": {
+      "actions": {
+        "handoff": 5,
+        "owner": 20,
+        "receipt": 11,
+        "replay": 93,
+        "wait": 64
+      },
+      "calls": 1388,
+      "cost_sensitivity": [
+        -0.006101036269430053,
+        -0.006606217616580313,
+        -0.007616580310880829
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 1,
+      "mask_changed": 72,
+      "mean_reward": 0.3514093264248704,
+      "n": 193,
+      "receipt_checks": 580,
+      "reward_difference": [
+        -0.0066062176165803095,
+        -0.017689896373056995,
+        -0.00038821243523316394
+      ],
+      "ticks": 1557,
+      "verified": 103,
+      "win": 0
+    },
+    "probability_cost|all": {
+      "actions": {
+        "handoff": 5,
+        "native": 47,
+        "owner": 20,
+        "receipt": 11,
+        "replay": 93,
+        "wait": 64
+      },
+      "calls": 1624,
+      "cost_sensitivity": [
+        -0.004906250000000001,
+        -0.0053125,
+        -0.006124999999999999
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 1,
+      "mask_changed": 72,
+      "mean_reward": 0.39278749999999996,
+      "n": 240,
+      "receipt_checks": 615,
+      "reward_difference": [
+        -0.0053124999999999995,
+        -0.0142003125,
+        -0.0003249999999999992
+      ],
+      "ticks": 1793,
+      "verified": 135,
+      "win": 0
+    },
+    "probability_cost|seen_capability_new_timing": {
+      "actions": {
+        "handoff": 5,
+        "native": 22,
+        "owner": 13,
+        "receipt": 11,
+        "replay": 26,
+        "wait": 43
+      },
+      "calls": 832,
+      "cost_sensitivity": [
+        -0.009187500000000003,
+        -0.009375000000000003,
+        -0.009749999999999997
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 1,
+      "mask_changed": 46,
+      "mean_reward": 0.34842499999999993,
+      "n": 120,
+      "receipt_checks": 373,
+      "reward_difference": [
+        -0.009374999999999998,
+        -0.026674999999999997,
+        0.0005256249999999981
+      ],
+      "ticks": 921,
+      "verified": 63,
+      "win": 0
+    },
+    "probability_cost|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 7,
+        "replay": 67,
+        "wait": 21
+      },
+      "calls": 792,
+      "cost_sensitivity": [
+        -0.0006250000000000001,
+        -0.0012500000000000002,
+        -0.0025000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 26,
+      "mean_reward": 0.43715,
+      "n": 120,
+      "receipt_checks": 242,
+      "reward_difference": [
+        -0.0012500000000000002,
+        -0.002375625,
+        -0.000275
+      ],
+      "ticks": 872,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_fixed_sft_s17|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 45,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_fixed_sft_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 45,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_fixed_sft_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 29,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_fixed_sft_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 16,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_fixed_sft_s37|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 23,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_fixed_sft_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 23,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_fixed_sft_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 9,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_fixed_sft_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 14,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_fixed_sft_s71|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 20,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_fixed_sft_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 20,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_fixed_sft_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 6,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_fixed_sft_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 14,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_generic_process_s17|actual_opportunities": {
+      "actions": {
+        "owner": 1,
+        "receipt": 96,
+        "replay": 66,
+        "wait": 30
+      },
+      "calls": 1429,
+      "cost_sensitivity": [
+        -0.013795336787564765,
+        -0.016398963730569947,
+        -0.02160621761658031
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 62,
+      "mean_reward": 0.3416165803108808,
+      "n": 193,
+      "receipt_checks": 648,
+      "reward_difference": [
+        -0.01639896373056994,
+        -0.03317629533678756,
+        -0.004626813471502586
+      ],
+      "ticks": 1576,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_generic_process_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 1,
+        "receipt": 96,
+        "replay": 66,
+        "wait": 30
+      },
+      "calls": 1665,
+      "cost_sensitivity": [
+        -0.011093749999999998,
+        -0.0131875,
+        -0.017374999999999998
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 62,
+      "mean_reward": 0.38491249999999994,
+      "n": 240,
+      "receipt_checks": 683,
+      "reward_difference": [
+        -0.013187499999999994,
+        -0.02675052083333333,
+        -0.0036958333333333288
+      ],
+      "ticks": 1812,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_generic_process_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "receipt": 60,
+        "replay": 18,
+        "wait": 20
+      },
+      "calls": 857,
+      "cost_sensitivity": [
+        -0.020350000000000004,
+        -0.0227,
+        -0.027399999999999994
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.3351,
+      "n": 120,
+      "receipt_checks": 424,
+      "reward_difference": [
+        -0.022699999999999998,
+        -0.049525000000000007,
+        -0.004474999999999997
+      ],
+      "ticks": 932,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_generic_process_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 1,
+        "receipt": 36,
+        "replay": 48,
+        "wait": 10
+      },
+      "calls": 808,
+      "cost_sensitivity": [
+        -0.0018374999999999952,
+        -0.0036750000000000007,
+        -0.007350000000000003
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 19,
+      "mean_reward": 0.43472500000000003,
+      "n": 120,
+      "receipt_checks": 259,
+      "reward_difference": [
+        -0.00367499999999999,
+        -0.006466874999999998,
+        -0.000966458333333325
+      ],
+      "ticks": 880,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_generic_process_s37|actual_opportunities": {
+      "actions": {
+        "owner": 1,
+        "receipt": 100,
+        "replay": 66,
+        "wait": 26
+      },
+      "calls": 1431,
+      "cost_sensitivity": [
+        -0.013841968911917095,
+        -0.016492227979274614,
+        -0.02179274611398964
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 56,
+      "mean_reward": 0.3415233160621762,
+      "n": 193,
+      "receipt_checks": 650,
+      "reward_difference": [
+        -0.016492227979274604,
+        -0.03323367875647668,
+        -0.004699481865284968
+      ],
+      "ticks": 1574,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_generic_process_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 1,
+        "receipt": 100,
+        "replay": 66,
+        "wait": 26
+      },
+      "calls": 1667,
+      "cost_sensitivity": [
+        -0.011131249999999999,
+        -0.013262500000000003,
+        -0.017525000000000002
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 56,
+      "mean_reward": 0.38483749999999994,
+      "n": 240,
+      "receipt_checks": 685,
+      "reward_difference": [
+        -0.013262499999999995,
+        -0.026774999999999997,
+        -0.0037583333333333275
+      ],
+      "ticks": 1810,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_generic_process_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "receipt": 64,
+        "replay": 18,
+        "wait": 16
+      },
+      "calls": 859,
+      "cost_sensitivity": [
+        -0.020425000000000006,
+        -0.022850000000000002,
+        -0.0277
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 37,
+      "mean_reward": 0.33495,
+      "n": 120,
+      "receipt_checks": 426,
+      "reward_difference": [
+        -0.022849999999999995,
+        -0.049650625,
+        -0.004625
+      ],
+      "ticks": 930,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_generic_process_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 1,
+        "receipt": 36,
+        "replay": 48,
+        "wait": 10
+      },
+      "calls": 808,
+      "cost_sensitivity": [
+        -0.0018374999999999952,
+        -0.0036750000000000007,
+        -0.007350000000000003
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 19,
+      "mean_reward": 0.43472500000000003,
+      "n": 120,
+      "receipt_checks": 259,
+      "reward_difference": [
+        -0.00367499999999999,
+        -0.006466874999999998,
+        -0.000966458333333325
+      ],
+      "ticks": 880,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_generic_process_s71|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 122,
+        "replay": 21,
+        "wait": 30
+      },
+      "calls": 1445,
+      "cost_sensitivity": [
+        -0.014665803108808285,
+        -0.018139896373056998,
+        -0.025088082901554412
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.3398756476683938,
+      "n": 193,
+      "receipt_checks": 664,
+      "reward_difference": [
+        -0.018139896373056984,
+        -0.035017746113989626,
+        -0.006165673575129521
+      ],
+      "ticks": 1592,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_generic_process_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 122,
+        "replay": 21,
+        "wait": 30
+      },
+      "calls": 1681,
+      "cost_sensitivity": [
+        -0.011793749999999993,
+        -0.014587500000000002,
+        -0.020175000000000002
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.38351250000000003,
+      "n": 240,
+      "receipt_checks": 699,
+      "reward_difference": [
+        -0.014587499999999988,
+        -0.028396249999999994,
+        -0.0048703125000000005
+      ],
+      "ticks": 1828,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_generic_process_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 71,
+        "replay": 5,
+        "wait": 16
+      },
+      "calls": 865,
+      "cost_sensitivity": [
+        -0.0209375,
+        -0.023875000000000004,
+        -0.02975
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.33392499999999997,
+      "n": 120,
+      "receipt_checks": 431,
+      "reward_difference": [
+        -0.02387499999999999,
+        -0.05062562500000001,
+        -0.005574999999999993
+      ],
+      "ticks": 936,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_generic_process_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 16,
+        "wait": 14
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.0026499999999999905,
+        -0.005300000000000003,
+        -0.010600000000000007
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 18,
+      "mean_reward": 0.4331,
+      "n": 120,
+      "receipt_checks": 268,
+      "reward_difference": [
+        -0.005299999999999984,
+        -0.008958958333333314,
+        -0.0015749999999999872
+      ],
+      "ticks": 892,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_outcome_s17|actual_opportunities": {
+      "actions": {
+        "owner": 24,
+        "receipt": 126,
+        "wait": 43
+      },
+      "calls": 1438,
+      "cost_sensitivity": [
+        -0.02538860103626942,
+        -0.028808290155440418,
+        -0.03564766839378239
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 18,
+      "mean_reward": 0.32920725388601035,
+      "n": 193,
+      "receipt_checks": 673,
+      "reward_difference": [
+        -0.028808290155440397,
+        -0.051808808290155425,
+        -0.010818264248704662
+      ],
+      "ticks": 1598,
+      "verified": 100,
+      "win": 0
+    },
+    "qwen_outcome_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 24,
+        "receipt": 126,
+        "wait": 43
+      },
+      "calls": 1674,
+      "cost_sensitivity": [
+        -0.02041666666666666,
+        -0.023166666666666672,
+        -0.02866666666666667
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 18,
+      "mean_reward": 0.3749333333333334,
+      "n": 240,
+      "receipt_checks": 708,
+      "reward_difference": [
+        -0.02316666666666666,
+        -0.041783749999999995,
+        -0.008749687499999992
+      ],
+      "ticks": 1834,
+      "verified": 132,
+      "win": 0
+    },
+    "qwen_outcome_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 7,
+        "receipt": 75,
+        "wait": 16
+      },
+      "calls": 868,
+      "cost_sensitivity": [
+        -0.0212,
+        -0.02440000000000001,
+        -0.0308
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 5,
+      "mean_reward": 0.3334,
+      "n": 120,
+      "receipt_checks": 434,
+      "reward_difference": [
+        -0.02439999999999999,
+        -0.051125,
+        -0.006099999999999991
+      ],
+      "ticks": 939,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_outcome_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 17,
+        "receipt": 51,
+        "wait": 27
+      },
+      "calls": 806,
+      "cost_sensitivity": [
+        -0.019633333333333322,
+        -0.021933333333333336,
+        -0.026533333333333343
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 13,
+      "mean_reward": 0.41646666666666665,
+      "n": 120,
+      "receipt_checks": 274,
+      "reward_difference": [
+        -0.021933333333333315,
+        -0.049941875,
+        -0.002374999999999989
+      ],
+      "ticks": 895,
+      "verified": 70,
+      "win": 0
+    },
+    "qwen_outcome_s37|actual_opportunities": {
+      "actions": {
+        "owner": 28,
+        "receipt": 124,
+        "wait": 41
+      },
+      "calls": 1437,
+      "cost_sensitivity": [
+        -0.025287564766839372,
+        -0.028606217616580314,
+        -0.03524352331606218
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 20,
+      "mean_reward": 0.3294093264248704,
+      "n": 193,
+      "receipt_checks": 670,
+      "reward_difference": [
+        -0.028606217616580297,
+        -0.05158056994818651,
+        -0.01060038860103627
+      ],
+      "ticks": 1595,
+      "verified": 100,
+      "win": 0
+    },
+    "qwen_outcome_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 28,
+        "receipt": 124,
+        "wait": 41
+      },
+      "calls": 1673,
+      "cost_sensitivity": [
+        -0.020335416666666658,
+        -0.02300416666666667,
+        -0.028341666666666668
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 20,
+      "mean_reward": 0.3750958333333333,
+      "n": 240,
+      "receipt_checks": 705,
+      "reward_difference": [
+        -0.023004166666666655,
+        -0.041670833333333324,
+        -0.008595624999999999
+      ],
+      "ticks": 1831,
+      "verified": 132,
+      "win": 0
+    },
+    "qwen_outcome_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 9,
+        "receipt": 73,
+        "wait": 16
+      },
+      "calls": 867,
+      "cost_sensitivity": [
+        -0.0211125,
+        -0.024225000000000007,
+        -0.030449999999999998
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 6,
+      "mean_reward": 0.33357499999999995,
+      "n": 120,
+      "receipt_checks": 433,
+      "reward_difference": [
+        -0.024224999999999993,
+        -0.050925000000000005,
+        -0.005925000000000001
+      ],
+      "ticks": 938,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_outcome_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 19,
+        "receipt": 51,
+        "wait": 25
+      },
+      "calls": 806,
+      "cost_sensitivity": [
+        -0.019558333333333323,
+        -0.021783333333333335,
+        -0.02623333333333334
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 2,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 14,
+      "mean_reward": 0.4166166666666667,
+      "n": 120,
+      "receipt_checks": 272,
+      "reward_difference": [
+        -0.021783333333333318,
+        -0.049801874999999975,
+        -0.0022747916666666567
+      ],
+      "ticks": 893,
+      "verified": 70,
+      "win": 0
+    },
+    "qwen_outcome_s71|actual_opportunities": {
+      "actions": {
+        "owner": 6,
+        "receipt": 113,
+        "replay": 41,
+        "wait": 33
+      },
+      "calls": 1433,
+      "cost_sensitivity": [
+        -0.0145440414507772,
+        -0.017481865284974096,
+        -0.02335751295336788
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 39,
+      "mean_reward": 0.34053367875647667,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017481865284974082,
+        -0.034419689119170975,
+        -0.005611269430051806
+      ],
+      "ticks": 1584,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_outcome_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 6,
+        "receipt": 113,
+        "replay": 41,
+        "wait": 33
+      },
+      "calls": 1669,
+      "cost_sensitivity": [
+        -0.011695833333333329,
+        -0.014058333333333336,
+        -0.018783333333333336
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 39,
+      "mean_reward": 0.38404166666666667,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014058333333333327,
+        -0.027762916666666658,
+        -0.004420833333333328
+      ],
+      "ticks": 1820,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_outcome_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 70,
+        "replay": 9,
+        "wait": 16
+      },
+      "calls": 863,
+      "cost_sensitivity": [
+        -0.020775000000000002,
+        -0.023550000000000005,
+        -0.0291
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.33425,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023549999999999995,
+        -0.050350624999999996,
+        -0.0052499999999999995
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_outcome_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 3,
+        "receipt": 43,
+        "replay": 32,
+        "wait": 17
+      },
+      "calls": 806,
+      "cost_sensitivity": [
+        -0.002616666666666661,
+        -0.0045666666666666685,
+        -0.008466666666666671
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 14,
+      "mean_reward": 0.43383333333333335,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0045666666666666555,
+        -0.007891874999999986,
+        -0.0015497916666666616
+      ],
+      "ticks": 886,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_targeted_process_s17|actual_opportunities": {
+      "actions": {
+        "owner": 6,
+        "receipt": 117,
+        "replay": 40,
+        "wait": 30
+      },
+      "calls": 1440,
+      "cost_sensitivity": [
+        -0.014800518134715024,
+        -0.017994818652849746,
+        -0.024383419689119168
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 50,
+      "mean_reward": 0.340020725388601,
+      "n": 193,
+      "receipt_checks": 658,
+      "reward_difference": [
+        -0.017994818652849732,
+        -0.034880829015544026,
+        -0.006046502590673564
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_targeted_process_s17|all": {
+      "actions": {
+        "native": 47,
+        "owner": 6,
+        "receipt": 117,
+        "replay": 40,
+        "wait": 30
+      },
+      "calls": 1676,
+      "cost_sensitivity": [
+        -0.01190208333333333,
+        -0.014470833333333334,
+        -0.01960833333333334
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 50,
+      "mean_reward": 0.38362916666666663,
+      "n": 240,
+      "receipt_checks": 693,
+      "reward_difference": [
+        -0.014470833333333325,
+        -0.028146458333333322,
+        -0.004829062499999995
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_targeted_process_s17|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 67,
+        "replay": 8,
+        "wait": 20
+      },
+      "calls": 862,
+      "cost_sensitivity": [
+        -0.020787500000000004,
+        -0.023575000000000006,
+        -0.029149999999999995
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 33,
+      "mean_reward": 0.334225,
+      "n": 120,
+      "receipt_checks": 429,
+      "reward_difference": [
+        -0.023574999999999995,
+        -0.05037499999999999,
+        -0.005274999999999997
+      ],
+      "ticks": 937,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_targeted_process_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 3,
+        "receipt": 50,
+        "replay": 32,
+        "wait": 10
+      },
+      "calls": 814,
+      "cost_sensitivity": [
+        -0.0030166666666666606,
+        -0.005366666666666669,
+        -0.010066666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 17,
+      "mean_reward": 0.4330333333333334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005366666666666653,
+        -0.00872499999999998,
+        -0.002283333333333326
+      ],
+      "ticks": 886,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_targeted_process_s37|actual_opportunities": {
+      "actions": {
+        "handoff": 7,
+        "owner": 1,
+        "receipt": 92,
+        "replay": 67,
+        "wait": 26
+      },
+      "calls": 1398,
+      "cost_sensitivity": [
+        -0.023652849740932638,
+        -0.024507772020725387,
+        -0.02621761658031088
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 46,
+      "mean_reward": 0.33350777202072535,
+      "n": 193,
+      "receipt_checks": 617,
+      "reward_difference": [
+        -0.02450777202072538,
+        -0.04700064766839377,
+        -0.00680751295336788
+      ],
+      "ticks": 1541,
+      "verified": 100,
+      "win": 0
+    },
+    "qwen_targeted_process_s37|all": {
+      "actions": {
+        "handoff": 7,
+        "native": 47,
+        "owner": 1,
+        "receipt": 92,
+        "replay": 67,
+        "wait": 26
+      },
+      "calls": 1634,
+      "cost_sensitivity": [
+        -0.01902083333333333,
+        -0.019708333333333335,
+        -0.021083333333333336
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 46,
+      "mean_reward": 0.3783916666666666,
+      "n": 240,
+      "receipt_checks": 652,
+      "reward_difference": [
+        -0.019708333333333328,
+        -0.037821145833333326,
+        -0.0055953125000000005
+      ],
+      "ticks": 1777,
+      "verified": 132,
+      "win": 0
+    },
+    "qwen_targeted_process_s37|seen_capability_new_timing": {
+      "actions": {
+        "handoff": 7,
+        "native": 22,
+        "receipt": 57,
+        "replay": 18,
+        "wait": 16
+      },
+      "calls": 825,
+      "cost_sensitivity": [
+        -0.035475000000000007,
+        -0.03495,
+        -0.0339
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 4,
+      "mask_changed": 35,
+      "mean_reward": 0.32284999999999997,
+      "n": 120,
+      "receipt_checks": 394,
+      "reward_difference": [
+        -0.034949999999999995,
+        -0.071325,
+        -0.007125000000000002
+      ],
+      "ticks": 896,
+      "verified": 60,
+      "win": 0
+    },
+    "qwen_targeted_process_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 1,
+        "receipt": 35,
+        "replay": 49,
+        "wait": 10
+      },
+      "calls": 809,
+      "cost_sensitivity": [
+        -0.002566666666666662,
+        -0.004466666666666668,
+        -0.00826666666666667
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 11,
+      "mean_reward": 0.43393333333333334,
+      "n": 120,
+      "receipt_checks": 258,
+      "reward_difference": [
+        -0.004466666666666656,
+        -0.00689187499999999,
+        -0.0025499999999999893
+      ],
+      "ticks": 881,
+      "verified": 72,
+      "win": 0
+    },
+    "qwen_targeted_process_s71|actual_opportunities": {
+      "actions": {
+        "owner": 19,
+        "receipt": 122,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1445,
+      "cost_sensitivity": [
+        -0.014572538860103623,
+        -0.017953367875647674,
+        -0.024715025906735754
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 40,
+      "mean_reward": 0.34006217616580314,
+      "n": 193,
+      "receipt_checks": 660,
+      "reward_difference": [
+        -0.017953367875647653,
+        -0.0348291450777202,
+        -0.005937823834196882
+      ],
+      "ticks": 1588,
+      "verified": 102,
+      "win": 0
+    },
+    "qwen_targeted_process_s71|all": {
+      "actions": {
+        "native": 47,
+        "owner": 19,
+        "receipt": 122,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1681,
+      "cost_sensitivity": [
+        -0.011718749999999997,
+        -0.014437500000000002,
+        -0.019875000000000007
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 40,
+      "mean_reward": 0.3836625,
+      "n": 240,
+      "receipt_checks": 695,
+      "reward_difference": [
+        -0.01443749999999999,
+        -0.02825031249999999,
+        -0.004699999999999988
+      ],
+      "ticks": 1824,
+      "verified": 134,
+      "win": 0
+    },
+    "qwen_targeted_process_s71|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 71,
+        "replay": 5,
+        "wait": 16
+      },
+      "calls": 865,
+      "cost_sensitivity": [
+        -0.0209375,
+        -0.023875000000000004,
+        -0.02975
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 24,
+      "mean_reward": 0.33392499999999997,
+      "n": 120,
+      "receipt_checks": 431,
+      "reward_difference": [
+        -0.02387499999999999,
+        -0.05062562500000001,
+        -0.005574999999999993
+      ],
+      "ticks": 936,
+      "verified": 62,
+      "win": 0
+    },
+    "qwen_targeted_process_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 13,
+        "receipt": 51,
+        "replay": 21,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 16,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "targeted_process_s17|actual_opportunities": {
+      "actions": {
+        "handoff": 1,
+        "owner": 10,
+        "receipt": 108,
+        "replay": 38,
+        "wait": 36
+      },
+      "calls": 1432,
+      "cost_sensitivity": [
+        -0.014489637305699478,
+        -0.017373056994818652,
+        -0.023139896373057002
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.34064248704663214,
+      "n": 193,
+      "receipt_checks": 654,
+      "reward_difference": [
+        -0.017373056994818645,
+        -0.0344252590673575,
+        -0.005238082901554401
+      ],
+      "ticks": 1585,
+      "verified": 102,
+      "win": 0
+    },
+    "targeted_process_s17|all": {
+      "actions": {
+        "handoff": 1,
+        "native": 47,
+        "owner": 10,
+        "receipt": 108,
+        "replay": 38,
+        "wait": 36
+      },
+      "calls": 1668,
+      "cost_sensitivity": [
+        -0.01165208333333333,
+        -0.013970833333333337,
+        -0.018608333333333338
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.3841291666666667,
+      "n": 240,
+      "receipt_checks": 689,
+      "reward_difference": [
+        -0.013970833333333326,
+        -0.027558749999999983,
+        -0.004158124999999998
+      ],
+      "ticks": 1821,
+      "verified": 134,
+      "win": 0
+    },
+    "targeted_process_s17|seen_capability_new_timing": {
+      "actions": {
+        "handoff": 1,
+        "native": 22,
+        "owner": 2,
+        "receipt": 60,
+        "replay": 14,
+        "wait": 21
+      },
+      "calls": 855,
+      "cost_sensitivity": [
+        -0.020200000000000003,
+        -0.022400000000000007,
+        -0.026799999999999994
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.3354,
+      "n": 120,
+      "receipt_checks": 422,
+      "reward_difference": [
+        -0.022399999999999996,
+        -0.049400625000000004,
+        -0.0040743750000000025
+      ],
+      "ticks": 931,
+      "verified": 62,
+      "win": 0
+    },
+    "targeted_process_s17|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 8,
+        "receipt": 48,
+        "replay": 24,
+        "wait": 15
+      },
+      "calls": 813,
+      "cost_sensitivity": [
+        -0.0031041666666666587,
+        -0.005541666666666669,
+        -0.010416666666666675
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 11,
+      "mean_reward": 0.4328583333333333,
+      "n": 120,
+      "receipt_checks": 267,
+      "reward_difference": [
+        -0.005541666666666655,
+        -0.009699999999999983,
+        -0.0015999999999999888
+      ],
+      "ticks": 890,
+      "verified": 72,
+      "win": 0
+    },
+    "targeted_process_s37|actual_opportunities": {
+      "actions": {
+        "owner": 12,
+        "receipt": 108,
+        "replay": 37,
+        "wait": 36
+      },
+      "calls": 1434,
+      "cost_sensitivity": [
+        -0.014582901554404141,
+        -0.01755958549222798,
+        -0.02351295336787565
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.3404559585492228,
+      "n": 193,
+      "receipt_checks": 656,
+      "reward_difference": [
+        -0.017559585492227973,
+        -0.034523445595854914,
+        -0.0054295336787564775
+      ],
+      "ticks": 1586,
+      "verified": 102,
+      "win": 0
+    },
+    "targeted_process_s37|all": {
+      "actions": {
+        "native": 47,
+        "owner": 12,
+        "receipt": 108,
+        "replay": 37,
+        "wait": 36
+      },
+      "calls": 1670,
+      "cost_sensitivity": [
+        -0.011727083333333329,
+        -0.014120833333333336,
+        -0.018908333333333336
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.38397916666666665,
+      "n": 240,
+      "receipt_checks": 691,
+      "reward_difference": [
+        -0.014120833333333326,
+        -0.027746354166666654,
+        -0.004358229166666663
+      ],
+      "ticks": 1822,
+      "verified": 134,
+      "win": 0
+    },
+    "targeted_process_s37|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 3,
+        "receipt": 60,
+        "replay": 14,
+        "wait": 21
+      },
+      "calls": 859,
+      "cost_sensitivity": [
+        -0.020525000000000005,
+        -0.023050000000000005,
+        -0.0281
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 23,
+      "mean_reward": 0.33475,
+      "n": 120,
+      "receipt_checks": 426,
+      "reward_difference": [
+        -0.023049999999999994,
+        -0.04990062500000001,
+        -0.004824999999999996
+      ],
+      "ticks": 934,
+      "verified": 62,
+      "win": 0
+    },
+    "targeted_process_s37|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 9,
+        "receipt": 48,
+        "replay": 23,
+        "wait": 15
+      },
+      "calls": 811,
+      "cost_sensitivity": [
+        -0.0029291666666666585,
+        -0.0051916666666666665,
+        -0.009716666666666674
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 7,
+      "mean_reward": 0.4332083333333333,
+      "n": 120,
+      "receipt_checks": 265,
+      "reward_difference": [
+        -0.0051916666666666535,
+        -0.00934208333333332,
+        -0.0012743749999999973
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "targeted_process_s71|actual_opportunities": {
+      "actions": {
+        "handoff": 1,
+        "owner": 13,
+        "receipt": 99,
+        "replay": 44,
+        "wait": 36
+      },
+      "calls": 1434,
+      "cost_sensitivity": [
+        -0.014505181347150257,
+        -0.017404145077720208,
+        -0.023202072538860103
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 39,
+      "mean_reward": 0.34061139896373055,
+      "n": 193,
+      "receipt_checks": 650,
+      "reward_difference": [
+        -0.017404145077720198,
+        -0.034451554404145074,
+        -0.005238082901554397
+      ],
+      "ticks": 1584,
+      "verified": 102,
+      "win": 0
+    },
+    "targeted_process_s71|all": {
+      "actions": {
+        "handoff": 1,
+        "native": 47,
+        "owner": 13,
+        "receipt": 99,
+        "replay": 44,
+        "wait": 36
+      },
+      "calls": 1670,
+      "cost_sensitivity": [
+        -0.01166458333333333,
+        -0.013995833333333338,
+        -0.018658333333333336
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 39,
+      "mean_reward": 0.3841041666666667,
+      "n": 240,
+      "receipt_checks": 685,
+      "reward_difference": [
+        -0.013995833333333325,
+        -0.027663437499999995,
+        -0.004158333333333328
+      ],
+      "ticks": 1820,
+      "verified": 134,
+      "win": 0
+    },
+    "targeted_process_s71|seen_capability_new_timing": {
+      "actions": {
+        "handoff": 1,
+        "native": 22,
+        "owner": 3,
+        "receipt": 55,
+        "replay": 13,
+        "wait": 26
+      },
+      "calls": 855,
+      "cost_sensitivity": [
+        -0.020237500000000005,
+        -0.022475000000000005,
+        -0.026949999999999995
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 26,
+      "mean_reward": 0.335325,
+      "n": 120,
+      "receipt_checks": 421,
+      "reward_difference": [
+        -0.022475,
+        -0.049400625000000004,
+        -0.004175
+      ],
+      "ticks": 933,
+      "verified": 62,
+      "win": 0
+    },
+    "targeted_process_s71|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 10,
+        "receipt": 44,
+        "replay": 31,
+        "wait": 10
+      },
+      "calls": 815,
+      "cost_sensitivity": [
+        -0.0030916666666666592,
+        -0.00551666666666667,
+        -0.010366666666666672
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 13,
+      "mean_reward": 0.4328833333333334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.005516666666666654,
+        -0.009633333333333317,
+        -0.001574583333333326
+      ],
+      "ticks": 887,
+      "verified": 72,
+      "win": 0
+    },
+    "teacher|actual_opportunities": {
+      "actions": {
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1444,
+      "cost_sensitivity": [
+        -0.014518134715025902,
+        -0.017844559585492234,
+        -0.024497409326424868
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.3401709844559585,
+      "n": 193,
+      "receipt_checks": 659,
+      "reward_difference": [
+        -0.017844559585492213,
+        -0.0347621761658031,
+        -0.005880699481865273
+      ],
+      "ticks": 1587,
+      "verified": 102,
+      "win": 0
+    },
+    "teacher|all": {
+      "actions": {
+        "native": 47,
+        "owner": 20,
+        "receipt": 121,
+        "replay": 26,
+        "wait": 26
+      },
+      "calls": 1680,
+      "cost_sensitivity": [
+        -0.011674999999999994,
+        -0.014350000000000003,
+        -0.019700000000000006
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "reward_difference": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "ticks": 1823,
+      "verified": 134,
+      "win": 0
+    },
+    "teacher|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "owner": 6,
+        "receipt": 70,
+        "replay": 6,
+        "wait": 16
+      },
+      "calls": 864,
+      "cost_sensitivity": [
+        -0.02085,
+        -0.023700000000000002,
+        -0.029399999999999996
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.3341,
+      "n": 120,
+      "receipt_checks": 430,
+      "reward_difference": [
+        -0.023699999999999992,
+        -0.050425625,
+        -0.005399999999999993
+      ],
+      "ticks": 935,
+      "verified": 62,
+      "win": 0
+    },
+    "teacher|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "owner": 14,
+        "receipt": 51,
+        "replay": 20,
+        "wait": 10
+      },
+      "calls": 816,
+      "cost_sensitivity": [
+        -0.002499999999999991,
+        -0.005000000000000003,
+        -0.010000000000000005
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.4334,
+      "n": 120,
+      "receipt_checks": 264,
+      "reward_difference": [
+        -0.0049999999999999845,
+        -0.008691874999999983,
+        -0.0013331249999999867
+      ],
+      "ticks": 888,
+      "verified": 72,
+      "win": 0
+    },
+    "tuned_rule|actual_opportunities": {
+      "actions": {
+        "replay": 90,
+        "wait": 103
+      },
+      "calls": 1358,
+      "cost_sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.3580155440414507,
+      "n": 193,
+      "receipt_checks": 601,
+      "reward_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ticks": 1574,
+      "verified": 104,
+      "win": 0
+    },
+    "tuned_rule|all": {
+      "actions": {
+        "native": 47,
+        "replay": 90,
+        "wait": 103
+      },
+      "calls": 1594,
+      "cost_sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.3981,
+      "n": 240,
+      "receipt_checks": 636,
+      "reward_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ticks": 1810,
+      "verified": 136,
+      "win": 0
+    },
+    "tuned_rule|seen_capability_new_timing": {
+      "actions": {
+        "native": 22,
+        "replay": 23,
+        "wait": 75
+      },
+      "calls": 815,
+      "cost_sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.35779999999999995,
+      "n": 120,
+      "receipt_checks": 390,
+      "reward_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ticks": 939,
+      "verified": 64,
+      "win": 0
+    },
+    "tuned_rule|unseen_capability": {
+      "actions": {
+        "native": 25,
+        "replay": 67,
+        "wait": 28
+      },
+      "calls": 779,
+      "cost_sensitivity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "loss": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.4383999999999999,
+      "n": 120,
+      "receipt_checks": 246,
+      "reward_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ticks": 871,
+      "verified": 72,
+      "win": 0
+    }
+  },
+  "selection_split": "dev"
+}

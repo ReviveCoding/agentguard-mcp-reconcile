@@ -1,0 +1,70 @@
+{
+  "halfway|24": {
+    "actual_selects": 360,
+    "known_commits_before_deadline": 113,
+    "matched": 137,
+    "misses_by_commit_at_deadline": {
+      "known_after": 7
+    },
+    "misses_by_commit_at_return": {
+      "known_after": 7
+    },
+    "n": 144,
+    "peak_connections": 13,
+    "pooled_p95_from_commit_ms": 130.07887620005926
+  },
+  "halfway|8": {
+    "actual_selects": 120,
+    "known_commits_before_deadline": 40,
+    "matched": 48,
+    "misses_by_commit_at_deadline": {},
+    "misses_by_commit_at_return": {},
+    "n": 48,
+    "peak_connections": 4,
+    "pooled_p95_from_commit_ms": 142.7004344499892
+  },
+  "notify|24": {
+    "actual_selects": 288,
+    "known_commits_before_deadline": 120,
+    "matched": 144,
+    "misses_by_commit_at_deadline": {},
+    "misses_by_commit_at_return": {},
+    "n": 144,
+    "peak_connections": 10,
+    "pooled_p95_from_commit_ms": 273.7368683002842
+  },
+  "notify|8": {
+    "actual_selects": 96,
+    "known_commits_before_deadline": 40,
+    "matched": 48,
+    "misses_by_commit_at_deadline": {},
+    "misses_by_commit_at_return": {},
+    "n": 48,
+    "peak_connections": 3,
+    "pooled_p95_from_commit_ms": 272.9195995495956
+  },
+  "poll|24": {
+    "actual_selects": 2250,
+    "known_commits_before_deadline": 109,
+    "matched": 135,
+    "misses_by_commit_at_deadline": {
+      "known_after": 9
+    },
+    "misses_by_commit_at_return": {
+      "known_after": 9
+    },
+    "n": 144,
+    "peak_connections": 22,
+    "pooled_p95_from_commit_ms": 43.995587499921314
+  },
+  "poll|8": {
+    "actual_selects": 863,
+    "known_commits_before_deadline": 40,
+    "matched": 48,
+    "misses_by_commit_at_deadline": {},
+    "misses_by_commit_at_return": {},
+    "n": 48,
+    "peak_connections": 7,
+    "pooled_p95_from_commit_ms": 17.603451549393853
+  }
+}

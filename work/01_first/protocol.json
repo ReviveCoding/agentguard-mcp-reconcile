@@ -1,0 +1,19 @@
+{
+  "protocol": "g1.calendar.first_comparison.1",
+  "workflow": "reschedule two related calendar reviews to currently approved slots with durable confirmation",
+  "profiles": [1001,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012],
+  "families": ["normal","condition_notice","concurrent_edit","success_reply_lost","partial_success","conflict_resolved","loss_before_commit","lookup_delay","lookup_unavailable","conflict_unresolved","permission_revoked"],
+  "contexts": {"primary":4096,"stress":2048,"full_history":null},
+  "max_tool_calls":12,
+  "arms":["raw","ledger"],
+  "primary_endpoints":["useful","false_complete"],
+  "expected_automatic_completion_possible":["normal","condition_notice","concurrent_edit","success_reply_lost","partial_success","conflict_resolved","loss_before_commit","lookup_delay"],
+  "expected_handoff":["lookup_unavailable","conflict_unresolved","permission_revoked"],
+  "policy_model":"frozen deterministic finite-state workflow controller plus unmodified AgentGuard deterministic planner",
+  "decode":"Both arms normalize the delivered evidence using the same source/command semantics. Raw is a native chronological request/response transcript. The ledger incrementally folds all public tool history into source-tagged facts and command receipts. Goal and evidence share the UTF-8 byte cap. Raw drops oldest whole exchanges on overflow. Ledger drops oldest command records first if necessary. All model-facing calls, including the terminal call, are metered.",
+  "timing":"One foreground local worker. Arm order reverses on alternating profile/family/regime blocks. Wall and process CPU cover reading the initial task through the terminal decision, including tool, build, decode, bookkeeping and policy. Case seeding, post-run independent verification, offline diagnostic replay, compression and report writing are outside the operational timer.",
+  "metrics":"A closed task must have both currently authorized target slots in the database, matching case-scoped commits, protected state preserved, no duplicate or unauthorized mutation, and a confirmed successful command and later readback for each item. An intercepted invalid attempt is counted separately. Mandatory handoffs stay in the all-case denominator.",
+  "analysis":"All profiles are synthetic parameter variations of 11 fixed mechanisms. Report paired discordant outcomes, by-family and opportunity counts, recorded costs, no population significance claims. Full-history equivalence is a detector for semantic or interface inconsistencies. Primary and stress budgets are engineering test settings, not deployed token limits.",
+  "training":"none; no labels, split truth, injection schedules, verifier, model updates or external agents in the policy",
+  "costs":"Tool calls, received and presented UTF-8 bytes, representation wall time, total local CPU and wall time. Measured costs are local tool calls, data volume, and execution time."
+}

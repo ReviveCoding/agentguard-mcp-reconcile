@@ -1,0 +1,14 @@
+{
+  "paired_controls_same_prefix": true,
+  "audited_boundary_and_integrated": 9648,
+  "weak_miss_identical_pairs": 16,
+  "strong_lookup_disambiguated_pairs": 16,
+  "latest_relational_state_alias_pairs": 8,
+  "counterfactual_single_prefixes": 20,
+  "historical_replays": 2416,
+  "cached_vector_closed_loops": 1680,
+  "directed_history_episodes": 128,
+  "real_connection_closing_trials": 120,
+  "native_intent_trials": 72,
+  "archived_verified_history_scan": 1400
+}

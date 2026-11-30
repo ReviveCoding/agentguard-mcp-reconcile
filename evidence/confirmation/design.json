@@ -1,0 +1,79 @@
+{
+  "adoption": "lower 95% bound above zero; no lost control completions; zero false, invalid, duplicate or protected-state or budget violations",
+  "arm_order": "alternate by schedule id parity",
+  "arms": [
+    "control",
+    "candidate"
+  ],
+  "calendar_seed": "240061 + profile",
+  "calibration_sha256": "301a98b48eccbce5f08b55dba3946bb9bae2e2ac7be4e2134586bd8cde940db3",
+  "code_and_inputs": {
+    "work/06_followup/inputs/G1_Boundary_Experiments_Reproduction.zip": "186612db52baab296055547eaec8e4f9c6a8a79848bb395ba7d1c66b97911012",
+    "work/06_followup/protocol.json": "8b50b14c8dc96b58c6d76dce0f44a184792078f4cd46cdee0de34134e9976c0b",
+    "work/06_followup/src/branches.py": "cd9f14ce791b849e7bc8fc9d3339e40263f45860908cdb6892408ce2dfb03420",
+    "work/06_followup/src/core.py": "df4ac2ed1637b5dbd65752a90e7877d104a6b23426ab3bb00372cddab29e8e58",
+    "work/06_followup/src/learning.py": "d55113769862bde2e0b05b2f3c332caf2078aad6756c7b4dc7a501a1dd411a4f",
+    "work/extensions/evaluation.py": "1f75ed6ed8be30a1aefd69ded3a9c9483cf384ab05e7fc7bfb7159f2b9fe64fb",
+    "work/extensions/paired.py": "4647c6bb365f26a4d9829e4801e95f333eac1df389080b6c9f1e913d6e2ce1f3",
+    "work/extensions/run.py": "a6380fae1f262bc8964024c71ed73a2c376d99295ca997e63adafc4f1a9a2ca6",
+    "work/extensions/runtime.py": "af74b8ebbce804521e900117b539f83770236aa7bbad54ebee9b433d4dbea5fd",
+    "work/extensions/scoring.py": "3eac28a328bd075d784382a085d5f48d86e33d99df9a2deb8cecfb67f461b383",
+    "work/extensions/service.py": "d1bab2c7496d71f662c7109bd017c2c518ba8062e47ddb035a81fa36dbb6e8d3"
+  },
+  "cost_metrics": [
+    "calls",
+    "receipt_checks",
+    "sql_selects",
+    "ticks",
+    "p95_episode_ms",
+    "p95_dispatch_sum_ms"
+  ],
+  "deadlines": [
+    8,
+    10,
+    12,
+    13
+  ],
+  "external_call_cap": 12,
+  "generator_configuration": "branches.casebook(test), override test.seed and test.n and profile offset only",
+  "hardware": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "head": "d1a5993be600945cbbaf343e09379da96399b21c",
+  "interval": "paired gain-minus-loss, simultaneous exact Bonferroni 95% interval",
+  "model": "none; public deterministic continuation",
+  "original_registration_sha256": "e4ffb70c176c8a5696b616d200d1e7f9ffaed0297d43fa469d9817498a0b61c7",
+  "pairs": 2176,
+  "primary": "on-time, independently verified workflow / all scheduled",
+  "profiles": [
+    162000,
+    164175
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "record_all_scheduled": true,
+  "rule": [
+    0,
+    12,
+    2
+  ],
+  "scope": "Design reference for the original 2,176-pair confirmation. No independent confirmatory results are included.",
+  "seed": 830127,
+  "source_protocol": "work/06_followup/protocol.json",
+  "split_law": "Stage 6 alternating held-out contract and timing law",
+  "sqlite": "3.53.1",
+  "study": "paid reconcile_finalize under tuned_rule",
+  "support": "all opt-in co-located simulation providers; uses native public lookup",
+  "target_power": {
+    "calibration_pairs": 96,
+    "discordance_upper": 0.1032574444498188,
+    "discordant": 4,
+    "mcnemar_power": 0.8128006746548471,
+    "profile_start": 162000,
+    "scheduled": 2176,
+    "seed": 830127,
+    "selection": "fixed before fresh confirmation; power applies to McNemar, not to the conservative CI",
+    "target_difference": 0.02
+  },
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

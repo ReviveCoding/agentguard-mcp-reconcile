@@ -1,0 +1,432 @@
+{
+  "comparator": "tuned_rule",
+  "development_rewards": {
+    "native": 0.20677477477477474,
+    "probability_cost": 0.21524324324324318,
+    "teacher": 0.2081261261261261,
+    "tuned_rule": 0.21607207207207205
+  },
+  "eligible": {
+    "dev": 111,
+    "test": 193,
+    "train": 326
+  },
+  "opportunity": {
+    "cases_in_repeated_classes": 84,
+    "future_best": 0.40599999999999997,
+    "observed_classes": 146,
+    "teacher": 0.3401709844559585,
+    "test_eligible": 193,
+    "test_exact_train_matches": 68,
+    "test_hindsight_public": 0.39597409326424865,
+    "train_only_public_lookup": 0.28416580310880823
+  },
+  "policies": {
+    "fixed_sft_s17": {
+      "calls": 1680,
+      "diff_reward_ci": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 44,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1823,
+      "verified": 134,
+      "won": 0
+    },
+    "fixed_sft_s37": {
+      "calls": 1680,
+      "diff_reward_ci": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 27,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1823,
+      "verified": 134,
+      "won": 0
+    },
+    "fixed_sft_s71": {
+      "calls": 1680,
+      "diff_reward_ci": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 43,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1823,
+      "verified": 134,
+      "won": 0
+    },
+    "generic_process_s17": {
+      "calls": 1670,
+      "diff_reward_ci": [
+        -0.014120833333333326,
+        -0.027746354166666654,
+        -0.004358229166666663
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.38397916666666665,
+      "n": 240,
+      "receipt_checks": 691,
+      "ticks": 1822,
+      "verified": 134,
+      "won": 0
+    },
+    "generic_process_s37": {
+      "calls": 1672,
+      "diff_reward_ci": [
+        -0.014408333333333327,
+        -0.02798458333333333,
+        -0.00460406249999999
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 13,
+      "mean_reward": 0.38369166666666665,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1828,
+      "verified": 134,
+      "won": 0
+    },
+    "generic_process_s71": {
+      "calls": 1674,
+      "diff_reward_ci": [
+        -0.014283333333333325,
+        -0.027921458333333326,
+        -0.004524895833333328
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 24,
+      "mean_reward": 0.38381666666666664,
+      "n": 240,
+      "receipt_checks": 690,
+      "ticks": 1821,
+      "verified": 134,
+      "won": 0
+    },
+    "native": {
+      "calls": 1701,
+      "diff_reward_ci": [
+        -0.01563333333333332,
+        -0.029379270833333315,
+        -0.006045729166666653
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.3824666666666667,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1819,
+      "verified": 134,
+      "won": 0
+    },
+    "outcome_s17": {
+      "calls": 1673,
+      "diff_reward_ci": [
+        -0.014270833333333325,
+        -0.027826041666666662,
+        -0.0045289583333333275
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.38382916666666667,
+      "n": 240,
+      "receipt_checks": 691,
+      "ticks": 1822,
+      "verified": 134,
+      "won": 0
+    },
+    "outcome_s37": {
+      "calls": 1670,
+      "diff_reward_ci": [
+        -0.014045833333333325,
+        -0.02763864583333333,
+        -0.004303854166666666
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 25,
+      "mean_reward": 0.3840541666666667,
+      "n": 240,
+      "receipt_checks": 689,
+      "ticks": 1820,
+      "verified": 134,
+      "won": 0
+    },
+    "outcome_s71": {
+      "calls": 1672,
+      "diff_reward_ci": [
+        -0.014145833333333326,
+        -0.02777583333333333,
+        -0.004408333333333321
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.38395416666666665,
+      "n": 240,
+      "receipt_checks": 689,
+      "ticks": 1820,
+      "verified": 134,
+      "won": 0
+    },
+    "probability_cost": {
+      "calls": 1624,
+      "diff_reward_ci": [
+        -0.0053124999999999995,
+        -0.0142003125,
+        -0.0003249999999999992
+      ],
+      "diff_verified_ci": [
+        -0.004166666666666667,
+        -0.0125,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 1,
+      "mask_changed": 72,
+      "mean_reward": 0.39278749999999996,
+      "n": 240,
+      "receipt_checks": 615,
+      "ticks": 1793,
+      "verified": 135,
+      "won": 0
+    },
+    "targeted_process_s17": {
+      "calls": 1668,
+      "diff_reward_ci": [
+        -0.013970833333333326,
+        -0.027558749999999983,
+        -0.004158124999999998
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 36,
+      "mean_reward": 0.3841291666666667,
+      "n": 240,
+      "receipt_checks": 689,
+      "ticks": 1821,
+      "verified": 134,
+      "won": 0
+    },
+    "targeted_process_s37": {
+      "calls": 1670,
+      "diff_reward_ci": [
+        -0.014120833333333326,
+        -0.027746354166666654,
+        -0.004358229166666663
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 30,
+      "mean_reward": 0.38397916666666665,
+      "n": 240,
+      "receipt_checks": 691,
+      "ticks": 1822,
+      "verified": 134,
+      "won": 0
+    },
+    "targeted_process_s71": {
+      "calls": 1670,
+      "diff_reward_ci": [
+        -0.013995833333333325,
+        -0.027663437499999995,
+        -0.004158333333333328
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 4,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 39,
+      "mean_reward": 0.3841041666666667,
+      "n": 240,
+      "receipt_checks": 685,
+      "ticks": 1820,
+      "verified": 134,
+      "won": 0
+    },
+    "teacher": {
+      "calls": 1680,
+      "diff_reward_ci": [
+        -0.014349999999999991,
+        -0.028158437499999998,
+        -0.004612291666666659
+      ],
+      "diff_verified_ci": [
+        -0.008333333333333333,
+        -0.020833333333333332,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 2,
+      "mask_changed": 0,
+      "mean_reward": 0.38375,
+      "n": 240,
+      "receipt_checks": 694,
+      "ticks": 1823,
+      "verified": 134,
+      "won": 0
+    },
+    "tuned_rule": {
+      "calls": 1594,
+      "diff_reward_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diff_verified_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicate": 0,
+      "false_complete": 0,
+      "inactive_submit": 3,
+      "invalid": 0,
+      "lost": 0,
+      "mask_changed": 0,
+      "mean_reward": 0.3981,
+      "n": 240,
+      "receipt_checks": 636,
+      "ticks": 1810,
+      "verified": 136,
+      "won": 0
+    }
+  },
+  "probability_C": 5,
+  "selected_rule": [
+    0,
+    12,
+    2
+  ]
+}

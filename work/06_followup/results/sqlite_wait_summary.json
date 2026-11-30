@@ -1,0 +1,50 @@
+{
+  "notify|1": {
+    "clients": 5,
+    "definitive_p95_ms": 174.91269999999992,
+    "matches": 5,
+    "p95_ms": 201.6362,
+    "peak_db_connections": 1,
+    "sql_selects": 9
+  },
+  "notify|24": {
+    "clients": 120,
+    "definitive_p95_ms": 202.21215,
+    "matches": 120,
+    "p95_ms": 204.365885,
+    "peak_db_connections": 21,
+    "sql_selects": 230
+  },
+  "notify|8": {
+    "clients": 40,
+    "definitive_p95_ms": 200.85376,
+    "matches": 40,
+    "p95_ms": 223.389195,
+    "peak_db_connections": 7,
+    "sql_selects": 79
+  },
+  "poll|1": {
+    "clients": 5,
+    "definitive_p95_ms": 41.99209999999999,
+    "matches": 5,
+    "p95_ms": 169.10627999999997,
+    "peak_db_connections": 2,
+    "sql_selects": 68
+  },
+  "poll|24": {
+    "clients": 120,
+    "definitive_p95_ms": 84.41038,
+    "matches": 120,
+    "p95_ms": 206.399745,
+    "peak_db_connections": 18,
+    "sql_selects": 1732
+  },
+  "poll|8": {
+    "clients": 40,
+    "definitive_p95_ms": 37.70533,
+    "matches": 40,
+    "p95_ms": 201.84993,
+    "peak_db_connections": 8,
+    "sql_selects": 743
+  }
+}

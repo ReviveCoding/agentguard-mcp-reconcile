@@ -1,0 +1,14 @@
+{
+  "role": "dev",
+  "operation": "power",
+  "max_n": null,
+  "cost_scenarios": null,
+  "scenarios": null,
+  "final": {
+    "primary": null,
+    "hypothesis": null,
+    "family": [],
+    "preserve": null,
+    "success": "primary"
+  }
+}

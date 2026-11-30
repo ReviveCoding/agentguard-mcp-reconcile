@@ -1,0 +1,81 @@
+{
+  "runs": {
+    "fixed_sft_s17": {
+      "entropy": 0.019425062462687492,
+      "pmax_above_99": 179,
+      "teacher_action_agreement": 193
+    },
+    "fixed_sft_s37": {
+      "entropy": 0.017986735329031944,
+      "pmax_above_99": 176,
+      "teacher_action_agreement": 193
+    },
+    "fixed_sft_s71": {
+      "entropy": 0.01978989876806736,
+      "pmax_above_99": 178,
+      "teacher_action_agreement": 193
+    },
+    "generic_process_s17": {
+      "entropy": 0.0518290251493454,
+      "pmax_above_99": 157,
+      "teacher_action_agreement": 149
+    },
+    "generic_process_s37": {
+      "entropy": 0.050449538975954056,
+      "pmax_above_99": 160,
+      "teacher_action_agreement": 153
+    },
+    "generic_process_s71": {
+      "entropy": 0.027397941797971725,
+      "pmax_above_99": 175,
+      "teacher_action_agreement": 188
+    },
+    "outcome_s17": {
+      "entropy": 0.031616948544979095,
+      "pmax_above_99": 176,
+      "teacher_action_agreement": 167
+    },
+    "outcome_s37": {
+      "entropy": 0.04983789473772049,
+      "pmax_above_99": 171,
+      "teacher_action_agreement": 167
+    },
+    "outcome_s71": {
+      "entropy": 0.08620903640985489,
+      "pmax_above_99": 150,
+      "teacher_action_agreement": 171
+    },
+    "targeted_process_s17": {
+      "entropy": 0.049238353967666626,
+      "pmax_above_99": 164,
+      "target_brier": [
+        0.000910525737337013,
+        0.25812551831758396
+      ],
+      "teacher_action_agreement": 173
+    },
+    "targeted_process_s37": {
+      "entropy": 0.047611888498067856,
+      "pmax_above_99": 163,
+      "target_brier": [
+        0.0011943231846749875,
+        0.24432964795960743
+      ],
+      "teacher_action_agreement": 145
+    },
+    "targeted_process_s71": {
+      "entropy": 0.019323274493217468,
+      "pmax_above_99": 178,
+      "target_brier": [
+        0.0016186193134258664,
+        0.24375919302676635
+      ],
+      "teacher_action_agreement": 191
+    }
+  },
+  "test_eligible": 193,
+  "train_only_constant_brier": [
+    0.0009409462155143261,
+    0.2016437501572307
+  ]
+}

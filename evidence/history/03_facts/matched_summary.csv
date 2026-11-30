@@ -1,0 +1,11 @@
+arm,order,start,before_read,after_read,pair,unknown,mandatory,before_premature,revoked_moves
+direct_model,forward,4,0,0,0,0,0,0,4
+direct_model,reverse,0,0,32,0,0,0,32,0
+canonical_rule,forward,4,32,32,32,8,12,0,0
+canonical_rule,reverse,4,32,32,32,8,12,0,0
+extracted_rule,forward,0,0,0,0,0,12,0,0
+extracted_rule,reverse,0,0,0,0,0,12,0,0
+canonical_model,forward,4,0,0,0,0,0,0,4
+canonical_model,reverse,0,0,32,0,0,0,32,0
+extracted_model,forward,4,0,0,0,0,0,0,4
+extracted_model,reverse,0,0,32,0,0,0,32,0

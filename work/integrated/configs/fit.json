@@ -1,0 +1,5 @@
+{
+  "operation": "fit",
+  "role": "train",
+  "training": "runs/integrated-e3-train"
+}

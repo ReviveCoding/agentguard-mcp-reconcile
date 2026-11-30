@@ -1,0 +1,17 @@
+profile,snapshot,observed_status,observed_revision,mixed
+89100,False,failed,1,1
+89100,True,pending,1,0
+89101,False,failed,1,1
+89101,True,pending,1,0
+89102,False,failed,1,1
+89102,True,pending,1,0
+89103,False,failed,1,1
+89103,True,pending,1,0
+89104,False,failed,1,1
+89104,True,pending,1,0
+89105,False,failed,1,1
+89105,True,pending,1,0
+89106,False,failed,1,1
+89106,True,pending,1,0
+89107,False,failed,1,1
+89107,True,pending,1,0

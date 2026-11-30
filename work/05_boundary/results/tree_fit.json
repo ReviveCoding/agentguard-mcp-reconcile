@@ -1,0 +1,32 @@
+{
+  "tree_base_8": {
+    "rows": 1740,
+    "unique": 51,
+    "correct": 51,
+    "depth": 8
+  },
+  "tree_pairs_8": {
+    "rows": 1744,
+    "unique": 53,
+    "correct": 53,
+    "depth": 8
+  },
+  "tree_swap_8": {
+    "rows": 3480,
+    "unique": 62,
+    "correct": 60,
+    "depth": 8
+  },
+  "tree_both_8": {
+    "rows": 3484,
+    "unique": 64,
+    "correct": 62,
+    "depth": 8
+  },
+  "tree_swap_9": {
+    "rows": 3480,
+    "unique": 62,
+    "correct": 62,
+    "depth": 9
+  }
+}

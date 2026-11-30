@@ -1,0 +1,17 @@
+{
+  "role": "final",
+  "final": {
+    "n": null,
+    "seed": null,
+    "policies": null,
+    "primary": null,
+    "hypothesis": null,
+    "preserve": null,
+    "family": [],
+    "success": "primary",
+    "registered_at": null,
+    "effect": null,
+    "settings": null,
+    "source_sha256": null
+  }
+}

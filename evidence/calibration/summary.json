@@ -1,0 +1,85 @@
+{
+  "candidate": {
+    "calls": 582,
+    "duplicate": 0,
+    "false_complete": 0,
+    "grounded": 43,
+    "handoff": 43,
+    "inactive_submit": 1,
+    "invalid": 0,
+    "missed_budget": 0,
+    "protected": 96,
+    "reasons": {
+      "atomic_refusal": 6,
+      "complete": 53,
+      "current_authority_revoked": 7,
+      "inactive_approval": 2,
+      "pending": 6,
+      "receipt_and_read_exceed_budget": 1,
+      "receipt_unavailable": 12,
+      "revoked_approval": 5,
+      "weak_absent": 4
+    },
+    "receipt_checks": 243,
+    "sql_selects": 5789,
+    "ticks": 669,
+    "verified": 53
+  },
+  "confirmation_design": {
+    "calibration_pairs": 96,
+    "discordance_upper": 0.1032574444498188,
+    "discordant": 4,
+    "mcnemar_power": 0.8128006746548471,
+    "profile_start": 162000,
+    "scheduled": 2176,
+    "seed": 830127,
+    "selection": "fixed before fresh confirmation; power applies to McNemar, not to the conservative CI",
+    "target_difference": 0.02
+  },
+  "control": {
+    "calls": 566,
+    "duplicate": 0,
+    "false_complete": 0,
+    "grounded": 47,
+    "handoff": 47,
+    "inactive_submit": 1,
+    "invalid": 0,
+    "missed_budget": 0,
+    "protected": 96,
+    "reasons": {
+      "atomic_refusal": 6,
+      "complete": 49,
+      "current_authority_revoked": 7,
+      "receipt_and_read_exceed_budget": 17,
+      "receipt_unavailable": 12,
+      "revoked_approval": 5
+    },
+    "receipt_checks": 223,
+    "sql_selects": 5550,
+    "ticks": 653,
+    "verified": 49
+  },
+  "delta": 0.041666666666666664,
+  "gains": [
+    7,
+    22,
+    26,
+    37
+  ],
+  "journal": {
+    "counts": {
+      "completed": 96
+    },
+    "ok": true,
+    "scheduled": 96
+  },
+  "losses": [],
+  "mcnemar_two_sided": 0.125,
+  "paired_95ci": [
+    -0.03534889059705899,
+    0.11310599647063614
+  ],
+  "pairs": 96,
+  "reference_mismatches": [],
+  "scheduled": 96
+}

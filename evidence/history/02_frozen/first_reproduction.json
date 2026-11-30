@@ -1,0 +1,228 @@
+{
+  "checks": {
+    "audit_effect_counts": 792,
+    "complete_episode_set": 1,
+    "controlflow_checkpoint": 1,
+    "controlflow_denominators": 1,
+    "controlflow_recall": 1,
+    "controlflow_stc": 1,
+    "dispatched_policy_actions": 4032,
+    "docflow_registered_contrast": 1,
+    "every_policy_action": 4824,
+    "every_policy_input_hash_and_size": 4824,
+    "frozen_code_and_protocol": 17,
+    "independent_public_evidence": 792,
+    "observed_costs": 792,
+    "published_counts": 48,
+    "reasonforge_seed_aggregate": 1,
+    "replicated_all_nontiming_fields": 792,
+    "replicated_public_and_hidden_trace": 792,
+    "reply_matches_submitted_id": 1728,
+    "rfdi_denominator": 1,
+    "unconfirmed_never_closed": 792,
+    "unique_episode": 792,
+    "upstream_git_and_sha256": 33
+  },
+  "extra_metrics": [
+    {
+      "regime": "primary",
+      "arm": "raw",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "ledger",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "ledger",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 48
+    },
+    {
+      "regime": "full_history",
+      "arm": "raw",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "ledger",
+      "unknown_at_close": 12,
+      "repeated_submissions_excluding_not_sent": 12,
+      "dedup_receipts_returned": 0,
+      "handoffs_with_any_commit": 12
+    }
+  ],
+  "handoff_reasons": [
+    {
+      "regime": "full_history",
+      "arm": "ledger",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "ledger",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "ledger",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "raw",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "raw",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "full_history",
+      "arm": "raw",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "ledger",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "ledger",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "ledger",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "raw",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "raw",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "primary",
+      "arm": "raw",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "ledger",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "ledger",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "ledger",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "concurrent_edit",
+      "reason": "target_without_receipt",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "conflict_unresolved",
+      "reason": "owner_required",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "lookup_delay",
+      "reason": "target_without_receipt",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "lookup_unavailable",
+      "reason": "outcome_unresolved",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "permission_revoked",
+      "reason": "revoked",
+      "count": 12
+    },
+    {
+      "regime": "stress",
+      "arm": "raw",
+      "family": "success_reply_lost",
+      "reason": "target_without_receipt",
+      "count": 12
+    }
+  ],
+  "hash_verified_sources": 33,
+  "replicated": true,
+  "historical_seed_difference": 0.008518518518518517
+}

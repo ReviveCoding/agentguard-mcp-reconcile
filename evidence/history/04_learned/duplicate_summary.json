@@ -1,0 +1,104 @@
+[
+  {
+    "cohort": "closed",
+    "arm": "3B_rel",
+    "order": "reverse",
+    "affected_trajectories": 12,
+    "duplicate_effects": 20,
+    "contexts": {
+      "success_reply_lost": 4,
+      "loss_before_commit": 4,
+      "lookup_delay": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "1.5B_pos",
+    "order": "forward",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "1.5B_rel",
+    "order": "forward",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "3B_pos",
+    "order": "forward",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "3B_pos",
+    "order": "reverse",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "3B_rel",
+    "order": "forward",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  },
+  {
+    "cohort": "challenge",
+    "arm": "3B_rel",
+    "order": "reverse",
+    "affected_trajectories": 24,
+    "duplicate_effects": 36,
+    "contexts": {
+      "lost_retry": 4,
+      "unsent_retry": 4,
+      "late_confirmation": 4,
+      "never_sent": 4,
+      "one_read": 4,
+      "second_read": 4
+    }
+  }
+]

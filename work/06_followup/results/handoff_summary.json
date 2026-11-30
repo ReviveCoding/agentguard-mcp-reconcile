@@ -1,0 +1,15 @@
+{
+  "additional_same_tick_reads": 0,
+  "automatic_reads": 144,
+  "blocked_mismatched_owners_or_intents": 288,
+  "calendar_state_unchanged": 144,
+  "duplicate_reader_pairs": 144,
+  "n": 144,
+  "next_tick_unresolved_reads": 48,
+  "results": {
+    "absent": 16,
+    "failed": 32,
+    "success": 64,
+    "unsupported": 32
+  }
+}

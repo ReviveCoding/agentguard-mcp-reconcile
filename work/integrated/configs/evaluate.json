@@ -1,0 +1,6 @@
+{
+  "operation": "evaluate",
+  "role": "dev",
+  "model": "runs/integrated-e3-fit",
+  "selection": "runs/integrated-e3-select"
+}

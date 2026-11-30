@@ -1,0 +1,248 @@
+{
+  "arms": {
+    "A": {
+      "calls": 183,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": 0.0,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.12797599984079644,
+          0.12797599984079644
+        ],
+        "loss_ids": [],
+        "losses": 0,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 22
+    },
+    "B": {
+      "calls": 184,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": 0.0,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.12797599984079644,
+          0.12797599984079644
+        ],
+        "loss_ids": [],
+        "losses": 0,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 22
+    },
+    "C": {
+      "calls": 184,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": 0.0,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.12797599984079644,
+          0.12797599984079644
+        ],
+        "loss_ids": [],
+        "losses": 0,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 22
+    },
+    "D": {
+      "calls": 149,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": -0.125,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.31420695115770114,
+          0.09950934793594494
+        ],
+        "loss_ids": [
+          1000003,
+          1000006,
+          1000019,
+          1000022
+        ],
+        "losses": 4,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 18
+    },
+    "E": {
+      "calls": 157,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": -0.125,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.31420695115770114,
+          0.09950934793594494
+        ],
+        "loss_ids": [
+          1000003,
+          1000006,
+          1000019,
+          1000022
+        ],
+        "losses": 4,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 18
+    },
+    "F": {
+      "calls": 184,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": 0.0,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.12797599984079644,
+          0.12797599984079644
+        ],
+        "loss_ids": [],
+        "losses": 0,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 22
+    },
+    "pending": {
+      "calls": 183,
+      "paired": {
+        "adopted": false,
+        "complete": true,
+        "difference": 0.0,
+        "gain_ids": [],
+        "gains": 0,
+        "interval": [
+          -0.12797599984079644,
+          0.12797599984079644
+        ],
+        "loss_ids": [],
+        "losses": 0,
+        "observed": 32,
+        "safety": {
+          "budget": 0,
+          "duplicate": 0,
+          "false_complete": 0,
+          "invalid": 0,
+          "protection": 0
+        },
+        "scheduled": 32
+      },
+      "safety": {
+        "budget": 0,
+        "duplicate": 0,
+        "false_complete": 0,
+        "invalid": 0,
+        "protection": 0
+      },
+      "verified": 22
+    }
+  },
+  "marker_sha256": "c4bf9cf8d35831bbd24425867c44b4fef2682318db3bc8691f6f13f9bbf132f8",
+  "n": 32,
+  "role": "fixed functional checks"
+}

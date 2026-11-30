@@ -1,0 +1,9 @@
+{
+  "residual_rms": 0.0409320630133152,
+  "equivalent_C": 596.8603536764831,
+  "cache_rows": {
+    "original": 63,
+    "ascending": 64,
+    "descending": 63
+  }
+}

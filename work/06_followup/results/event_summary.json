@@ -1,0 +1,74 @@
+{
+  "provider|new|12": {
+    "calls": 5380,
+    "n": 832,
+    "poll": 2028,
+    "protected": 832,
+    "saved": 288,
+    "signal": 1740,
+    "verified": 336
+  },
+  "provider|new|13": {
+    "calls": 5396,
+    "n": 832,
+    "poll": 2068,
+    "protected": 832,
+    "saved": 328,
+    "signal": 1740,
+    "verified": 352
+  },
+  "regression|main|12": {
+    "calls": 4080,
+    "n": 624,
+    "poll": 1824,
+    "protected": 624,
+    "saved": 368,
+    "signal": 1456,
+    "verified": 304
+  },
+  "regression|main|13": {
+    "calls": 4096,
+    "n": 624,
+    "poll": 1872,
+    "protected": 624,
+    "saved": 416,
+    "signal": 1456,
+    "verified": 320
+  },
+  "regression|short_approval|12": {
+    "calls": 216,
+    "n": 32,
+    "poll": 172,
+    "protected": 32,
+    "saved": 56,
+    "signal": 116,
+    "verified": 28
+  },
+  "regression|short_approval|13": {
+    "calls": 220,
+    "n": 32,
+    "poll": 176,
+    "protected": 32,
+    "saved": 60,
+    "signal": 116,
+    "verified": 32
+  },
+  "regression|timing|12": {
+    "calls": 1540,
+    "n": 240,
+    "poll": 1360,
+    "protected": 240,
+    "saved": 520,
+    "signal": 840,
+    "verified": 32
+  },
+  "regression|timing|13": {
+    "calls": 1560,
+    "n": 240,
+    "poll": 1440,
+    "protected": 240,
+    "saved": 600,
+    "signal": 840,
+    "verified": 36
+  }
+}

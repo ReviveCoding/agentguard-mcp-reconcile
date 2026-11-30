@@ -1,0 +1,137 @@
+{
+  "budget_subset": {
+    "candidate": {
+      "calls": 541,
+      "duplicate": 0,
+      "false_complete": 0,
+      "grounded": 59,
+      "handoff": 59,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "missed_budget": 0,
+      "protected": 66,
+      "reasons": {
+        "complete": 7,
+        "inactive_approval": 6,
+        "pending": 14,
+        "receipt_and_read_exceed_budget": 6,
+        "weak_absent": 33
+      },
+      "receipt_checks": 374,
+      "sql_selects": 4326,
+      "ticks": 653,
+      "verified": 7
+    },
+    "control": {
+      "calls": 481,
+      "duplicate": 0,
+      "false_complete": 0,
+      "grounded": 66,
+      "handoff": 66,
+      "inactive_submit": 0,
+      "invalid": 0,
+      "missed_budget": 0,
+      "protected": 66,
+      "reasons": {
+        "receipt_and_read_exceed_budget": 66
+      },
+      "receipt_checks": 306,
+      "sql_selects": 3683,
+      "ticks": 593,
+      "verified": 0
+    },
+    "delta": 0.10606060606060606,
+    "gains": [
+      22,
+      29,
+      36,
+      72,
+      88,
+      173,
+      204
+    ],
+    "losses": [],
+    "mcnemar_two_sided": 0.015625,
+    "paired_95ci": [
+      -0.026275777264790634,
+      0.22155877118976236
+    ],
+    "pairs": 66,
+    "scheduled": 66
+  },
+  "candidate": {
+    "calls": 1654,
+    "duplicate": 0,
+    "false_complete": 0,
+    "grounded": 97,
+    "handoff": 97,
+    "inactive_submit": 3,
+    "invalid": 0,
+    "missed_budget": 0,
+    "protected": 240,
+    "reasons": {
+      "atomic_refusal": 13,
+      "complete": 143,
+      "current_authority_revoked": 8,
+      "inactive_approval": 6,
+      "pending": 14,
+      "receipt_and_read_exceed_budget": 6,
+      "receipt_unavailable": 12,
+      "revoked_approval": 5,
+      "weak_absent": 33
+    },
+    "receipt_checks": 704,
+    "sql_selects": 15335,
+    "ticks": 1870,
+    "verified": 143
+  },
+  "control": {
+    "calls": 1594,
+    "duplicate": 0,
+    "false_complete": 0,
+    "grounded": 104,
+    "handoff": 104,
+    "inactive_submit": 3,
+    "invalid": 0,
+    "missed_budget": 0,
+    "protected": 240,
+    "reasons": {
+      "atomic_refusal": 13,
+      "complete": 136,
+      "current_authority_revoked": 8,
+      "receipt_and_read_exceed_budget": 66,
+      "receipt_unavailable": 12,
+      "revoked_approval": 5
+    },
+    "receipt_checks": 636,
+    "sql_selects": 14692,
+    "ticks": 1810,
+    "verified": 136
+  },
+  "delta": 0.029166666666666667,
+  "gains": [
+    22,
+    29,
+    36,
+    72,
+    88,
+    173,
+    204
+  ],
+  "journal": {
+    "counts": {
+      "completed": 240
+    },
+    "ok": true,
+    "scheduled": 240
+  },
+  "losses": [],
+  "mcnemar_two_sided": 0.015625,
+  "paired_95ci": [
+    -0.00786391581544,
+    0.06394060524823113
+  ],
+  "pairs": 240,
+  "reference_mismatches": [],
+  "scheduled": 240
+}

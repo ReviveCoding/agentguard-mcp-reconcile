@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "domain": "synthetic two-meeting calendar with native SQLite writes",
+  "tool_cap": 12,
+  "deadlines": [12, 13],
+  "regression": {"main":624,"timing":240,"short_approval":32},
+  "provider_factorial": {"authoritative_receipt":[false,true],"exact_replay":[false,true],"approval_with_receipt":[false,true],"heldout_profiles_per_mechanism":4},
+  "branch_actions":["receipt","owner","wait","replay","handoff"],
+  "branch_observation": ["advertised receipt and replay and authority capabilities","lookup availability","load and authority churn band published at intake","last public receipt and authority status","elapsed ticks and deadline"],
+  "branch_splits": {"train":{"seed":4017,"n":420,"timing_law":"uniform"},"dev":{"seed":10009,"n":140,"timing_law":"uniform"},"test":{"seed":71993,"n":240,"timing_law":"alternating_queue_and_tie"}},
+  "primary_utility": {"verified":1,"handoff":-0.08,"external_calls":-0.012,"explicit_backend_receipt_checks":-0.003,"elapsed_ticks":-0.006,"submitted_while_revoked":-0.08,"false_or_illegal_or_duplicate":-2},
+  "training": {"sft_labels":"fixed strong rule action","arms":["fixed_sft","outcome","generic_process","targeted_process"],"selection":"development only","generic_targets":["public slack fraction","public lookup availability"],"targeted_targets":["verified approval still active at branch","original command already committed at branch"],"seeds":[17,37,71],"epochs_sft":80,"epochs_post":100},
+  "comparison": "same exogenous trace, public features, safety mask, SFT weights, and deterministic continuation. One discretionary decision per episode. Held-out test locked until policy selection.",
+  "operations": {"concurrent_waiters":[1,8,24],"repeats":5,"statuses":["success","failed","pending"],"methods":["poll","notify"],"metrics":["actual SQLite SELECTs","peak open connections","p95 elapsed milliseconds","status agreement"]},
+  "uncertainty": "paired bootstrap by independently generated held-out schedule, 5000 draws, conditional on fitted policies. Seeds and Cartesian profile copies are not extra independent observations."
+}
