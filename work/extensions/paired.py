@@ -12,11 +12,12 @@ import os
 from pathlib import Path
 import platform
 import sqlite3
-import subprocess
 import sys
 import tempfile
 from time import perf_counter_ns
 from types import SimpleNamespace
+
+from work.provenance import source_identity
 
 from .run import load_core, prepare_stage, run_cases
 from .runtime import _destination, repository
@@ -185,11 +186,12 @@ def main(argv=None):
         p.error("The confirmation requires the original registered source. See docs/experiments.md.")
     if args.calibration is not None:
         p.error("Calibration input is reserved for the original registered confirmation.")
+    identity = source_identity(ROOT)
     dest = args.out.resolve()
     if dest.parent != ROOT / "runs":
         _destination(dest)
     dest.mkdir(parents=True, exist_ok=False)
-    files = [Path(__file__), *(ROOT / "work/extensions" / f for f in
+    files = [Path(__file__), ROOT / "work/provenance.py", *(ROOT / "work/extensions" / f for f in
              ("run.py", "service.py", "scoring.py", "runtime.py", "evaluation.py")),
              *(STAGE / "src" / f for f in ("core.py", "branches.py", "learning.py")), STAGE / "protocol.json",
              STAGE / "inputs/calendar-runtime.zip"]
@@ -207,7 +209,7 @@ def main(argv=None):
                   hardware=next(s.split(":",1)[1].strip() for s in Path("/proc/cpuinfo").read_text().splitlines()
                                 if s.startswith("model name")), platform=platform.platform(), python=sys.version,
                   sqlite=sqlite3.sqlite_version, threads={k:os.environ.get(k) for k in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS")},
-                  head=subprocess.check_output(["git","rev-parse","HEAD"], cwd=ROOT, text=True).strip(),
+                  **identity,
                   input_sha256={str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},
                   output_path=str(dest), command=[sys.executable,"-B","-m","work.extensions.paired",*sys.argv[1:]])
     if args.calibration is not None:

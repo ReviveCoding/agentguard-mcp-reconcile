@@ -52,3 +52,21 @@ jobs:
             --regression "$RUNNER_TEMP/regression" \
             --calibration "$RUNNER_TEMP/calibration" \
             --functional "$RUNNER_TEMP/functional"
+      - name: Replay the documented commands from a source archive
+        shell: bash
+        run: |
+          mkdir "$RUNNER_TEMP/exported"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/exported"
+          cd "$RUNNER_TEMP/exported"
+          test "$(cat REVISION)" = "$GITHUB_SHA"
+          python -m work.extensions.paired --split regression --out runs/regression
+          python -m work.extensions.paired --split calibration --out runs/calibration
+          python -m work.integrated run E1 --config work/integrated/configs/check-v2.json --out runs/integrated-functional
+          python scripts/verify_results.py --regression runs/regression --calibration runs/calibration --functional runs/integrated-functional
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          for file in ("regression/protocol.json", "calibration/protocol.json", "integrated-functional/manifest.json"):
+              metadata = json.loads((Path("runs") / file).read_text())
+              assert (metadata["head"], metadata["source_kind"], metadata["working_state"]) == (os.environ["GITHUB_SHA"], "archive", None)
+          PY

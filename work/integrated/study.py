@@ -16,6 +16,8 @@ from datetime import datetime
 from math import isfinite
 from time import perf_counter_ns
 
+from work.provenance import source_identity
+
 from .config import (
     ROOT,
     SPLITS,
@@ -51,7 +53,7 @@ def write(path, value):
         json.dump(value, f, sort_keys=True, allow_nan=False, ensure_ascii=False)
 
 
-NATIVE_MANIFEST_SHA256 = "924f62a602873641b76781d2bf8e2454015efb9828f5f29b50c91a4bae40261c"
+NATIVE_MANIFEST_SHA256 = "c35ab3a222801a90ae9a106f3e8d6c235ee8efae1ccd4f85ec8ffb06e90d73f2"
 
 
 def native_sources():
@@ -976,7 +978,7 @@ def execute_study(track, opt, destination, e5_resume=None):
     manifest = dict(
         track=track,
         options=opt,
-        head=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
+        **source_identity(ROOT),
         source_sha256=sources(),
         allocation=final or SPLITS[role],
         expected_scheduled=scheduled_count(track, opt, final),
@@ -999,9 +1001,6 @@ def execute_study(track, opt, destination, e5_resume=None):
         training=opt["training"],
     )
     manifest["native_sources"] = native_sources()
-    manifest["working_state"] = subprocess.check_output(
-        ["git", "--no-optional-locks", "status", "--short"], cwd=ROOT, text=True
-    )
     if e5_resume is not None and track != "E5":
         raise ValueError("Checkpoint input only applies to E5")
     archive, reused, resume_evidence = None, {}, None
@@ -1013,6 +1012,10 @@ def execute_study(track, opt, destination, e5_resume=None):
         parent_names = {"work/integrated/" + name for name in ("e5_checkpoint.py", "cli.py", "study.py")}
         predecessors = []
         for rev in ("08e34fcf34c8d3e2a82f1c2d0f3877a968750bab", "2b78ba09342bfce4fe085c5525ef538584d33853"):
+            if manifest["source_kind"] != "checkout" or subprocess.run(
+                ["git", "cat-file", "-e", rev + "^{commit}"], cwd=ROOT, stderr=subprocess.DEVNULL
+            ).returncode:
+                continue
             predecessor = dict(manifest["source_sha256"])
             names = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", rev], cwd=ROOT, text=True).splitlines()
             for name in parent_names:

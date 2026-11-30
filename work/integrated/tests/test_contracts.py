@@ -152,7 +152,9 @@ main(['--help'])
                 self.assertEqual(cli.main(["validate", name]), expected)
 
     def test_registration_and_pending_final(self):
-        self.assertEqual(len(study.native_sources()), 11)
+        native = study.native_sources()
+        self.assertEqual(len(native), 12)
+        self.assertEqual(native["work/provenance.py"], e0.sha(study.ROOT / "work/provenance.py"))
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             self.assertFalse(e0.readiness(root)["ready"])

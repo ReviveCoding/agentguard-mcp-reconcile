@@ -4,3 +4,4 @@
 *.npz binary
 *.npy binary
 *.csv -text
+REVISION export-subst

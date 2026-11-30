@@ -76,7 +76,7 @@ def prefix(record_path, schedule, manifest, predecessor):
     current=manifest["source_sha256"]
     previous=origin["source_sha256"]
     if current != previous and (origin["head"], previous) not in (predecessor or ()):
-        raise ValueError("E5 archive source does not match this execution's declared lineage")
+        raise ValueError("E5 archive source does not match this execution's declared lineage. Use the matching research checkout for historical recovery.")
     with closing(sqlite3.connect((archive/"schedule.sqlite").as_uri()+"?mode=ro",uri=True)) as db:
         if db.execute("PRAGMA integrity_check").fetchall()!=[("ok",)]:
             raise ValueError("E5 archive ledger is invalid")

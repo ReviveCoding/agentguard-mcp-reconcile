@@ -11,11 +11,11 @@ Each pair runs the same synthetic schedule twice. The control checks a receipt a
 | Regression | 240 | 136 | 143 | 7 / 0 | 1,594 / 1,654 |
 | Disjoint calibration | 96 | 49 | 53 | 4 / 0 | 566 / 582 |
 
-Both arms recorded zero false completions, duplicate effects and invalid completions across these cohorts. These are fixed development results. The independently registered confirmation covers 2,176 additional pairs and has a separate execution record. [Evidence and interpretation](docs/experiments.md)
+Both arms recorded zero false completions, duplicate effects and invalid completions across these cohorts. These are fixed development results. The independently registered 2,176-pair confirmation is pending. [Evidence and interpretation](docs/experiments.md)
 
 ## Run a replay
 
-Use Python 3.12 on Linux or WSL. From the repository root:
+Use Python 3.12 on Linux or WSL. The commands work from a Git checkout or the extracted release ZIP. Start in the project root and use fresh output directories for each replay.
 
 ```bash
 python3.12 -m venv .venv
@@ -24,8 +24,8 @@ python -m pip install -r requirements.txt
 python scripts/verify_results.py
 python -m work.extensions.paired --split regression --out runs/regression
 python -m work.extensions.paired --split calibration --out runs/calibration
-python -m work.integrated run E1 --config work/integrated/configs/check-v2.json --out runs/functional
-python scripts/verify_results.py --regression runs/regression --calibration runs/calibration --functional runs/functional
+python -m work.integrated run E1 --config work/integrated/configs/check-v2.json --out runs/integrated-functional
+python scripts/verify_results.py --regression runs/regression --calibration runs/calibration --functional runs/integrated-functional
 ```
 
 The replay writes SQLite ledgers to the supplied output directories. The final check compares each pair's recorded metrics and hashes and each functional arm's public trace, call count and terminal outcome. The standard replay runs on CPU with the inputs in this repository.

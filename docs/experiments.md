@@ -40,6 +40,12 @@ The original confirmation uses the frozen research checkout. Given that checkout
 G1_REGISTERED_ROOT=/path/to/frozen-checkout python -m work.integrated validate E0
 ```
 
+## Moving a working copy
+
+The release ZIP contains a commit stamp and the inputs for the standard CPU replay. Verify its SHA-256 against the release checksum before extraction. Replay manifests record the source kind, commit and input hashes. A Git checkout also records the working-tree status. Use a Git clone or the offline Git bundle to continue development with history and tags.
+
+Historical recovery uses the research checkpoint, including its SQLite evidence, original source revisions and recorded timing environment. The portable research package includes these separately. The frozen confirmation and timing comparisons retain their original validation criteria.
+
 ## Optional model experiments
 
 The standard replay uses the bundled calendar simulator and a deterministic decision rule. Separate model experiments use public state features, a recorded base-model revision and saved numerical adapters. Base weights are acquired separately for optional refitting. The model identity and expected asset digests are included. [Model identity](../work/06_followup/results/qwen_model_identity.json) · [Asset hashes](../work/06_followup/inputs/qwen_model_assets.sha256)
