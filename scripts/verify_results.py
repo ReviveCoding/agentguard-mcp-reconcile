@@ -54,14 +54,16 @@ def check_sample(split, replay):
     require(isclose(sign_test(len(gains), len(losses)), summary["mcnemar_two_sided"]), split + " paired test")
     if replay:
         with open_ledger(replay / "cases.sqlite") as db:
-            records = db.execute("SELECT id, job, status, result FROM cases ORDER BY id").fetchall()
-        require(len(records) == count, split + " replay denominator")
-        for case, plan, status, result in records:
-            job = json.loads(plan)
-            metrics = json.loads(result)["metrics"]
-            observed = {"case": case, "profile": job["profile"], "deadline": job["deadline"], "status": status}
-            observed.update({arm: metrics[arm] for arm in ("control", "candidate")})
-            require(observed == cases[case], f"{split} replay differs for case {case}")
+            records = db.execute("SELECT id, job, status, result FROM cases ORDER BY id")
+            observed_count = 0
+            for case, plan, status, result in records:
+                observed_count += 1
+                job = json.loads(plan)
+                metrics = json.loads(result)["metrics"]
+                observed = {"case": case, "profile": job["profile"], "deadline": job["deadline"], "status": status}
+                observed.update({arm: metrics[arm] for arm in ("control", "candidate")})
+                require(observed == cases[case], f"{split} replay differs for case {case}")
+            require(observed_count == count, split + " replay denominator")
     print(f"{split}: {count} pairs, {len(gains)} gains, {len(losses)} losses")
     return profiles
 
