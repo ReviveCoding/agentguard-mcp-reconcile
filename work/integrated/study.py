@@ -203,21 +203,26 @@ def artifact(path, track, operation=None):
 
 def collected(path):
     path, meta = artifact(path, "E3", "collect")
-    with closing(sqlite3.connect((path / "schedule.sqlite").resolve().as_uri() + "?mode=ro", uri=True)) as db:
-        cohort = list(db.execute("SELECT id,status,result FROM jobs ORDER BY rowid"))
     role = meta["options"]["role"]
-    expected = list(population(role, meta["options"], None))
-    if ([ident for ident, _, _ in cohort] != list(map(str, expected))
-            or meta["expected_scheduled"] != len(expected)
-            or any(state != "done" or payload is None for _, state, payload in cohort)):
+    expected = iter(population(role, meta["options"], None))
+    end = object()
+    examples = []
+    count = 0
+    with closing(sqlite3.connect((path / "schedule.sqlite").resolve().as_uri() + "?mode=ro", uri=True)) as db:
+        for key, state, payload in db.execute("SELECT id,status,result FROM jobs ORDER BY rowid"):
+            ident = next(expected, end)
+            if ident is end or key != str(ident) or state != "done" or payload is None:
+                raise ValueError("Incomplete or misallocated collection ledger")
+            row = json.loads(payload)
+            if ((row["case"], row["cluster"], row["role"]) != (ident, ident, role)
+                    or any((item["case"], item["family"], item["role"]) != (ident, ident, role)
+                           for item in row["examples"])):
+                raise ValueError("Collection record belongs to a different schedule or partition")
+            examples.extend(row["examples"])
+            count += 1
+    if next(expected, end) is not end or count != meta["expected_scheduled"]:
         raise ValueError("Incomplete or misallocated collection ledger")
-    rows = [json.loads(payload) for _, _, payload in cohort]
-    for ident, row in zip(expected, rows, strict=True):
-        if ((row["case"], row["cluster"], row["role"]) != (ident, ident, role)
-                or any((item["case"], item["family"], item["role"]) != (ident, ident, role)
-                       for item in row["examples"])):
-            raise ValueError("Collection record belongs to a different schedule or partition")
-    return meta, [r for job in rows for r in job["examples"]]
+    return meta, examples
 
 
 def verified_pilot(path, schedule, opt, manifest):
