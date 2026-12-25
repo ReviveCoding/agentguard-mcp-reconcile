@@ -42,3 +42,5 @@ The replay writes SQLite ledgers to the supplied output directories. The final c
 | `evidence/` | Published pairs, functional reference records, recovery counts and the confirmation design |
 
 [Experiment guide](docs/experiments.md) · [Third-party software and model provenance](THIRD_PARTY.md)
+
+[Technical report](TECHNICAL_REPORT.md)
