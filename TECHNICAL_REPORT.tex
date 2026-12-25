@@ -16,27 +16,33 @@
 \setlength{\tabcolsep}{4.5pt}
 \raggedbottom
 \setlength{\emergencystretch}{3em}
-\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\sub}[1]{\subsection{#1}}
 \newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
-\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+
 \newcommand{\mathline}[1]{\par\begingroup
 \setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
 \colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
 \newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\setcounter{secnumdepth}{1}
+\clubpenalty=7000\widowpenalty=7000\displaywidowpenalty=7000
 \makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.6ex plus -.6ex minus -.1ex}{.7ex}{\raggedright\color{Ink}\LARGE\sffamily\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.2ex}{.2ex}{\raggedright\color{Teal}\large\sffamily\bfseries}}
 \def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize agentguard-mcp-reconcile}}
 \def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \makeatother
 \pagestyle{research}
 \begin{document}
+
+
 \color{Ink}
 \linespread{1.075}\selectfont
 
 
 \pdfbookmark[0]{Completing two calendar writes when a receipt is missing}{opening}
 
-\kicker{01\quad RESEARCH QUESTION}
+\kicker{RESEARCH QUESTION}
 
 {\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries Completing two calendar writes when a receipt is missing\par}
 
@@ -46,11 +52,11 @@
 
 The last available provider call creates a specific failure mode. Both writes may have committed, yet a client that checks a receipt and then requests closure needs two calls. The benchmark tests whether a provider can resolve the outstanding key and record completion together within a 12-call limit.
 
-\sub{Main finding}
+\textsf{\bfseries\color{Teal}Principal finding.}\enspace
 
 Seven regression cases and four calibration cases changed from failure to completion. Reconciliation made better use of the last call in those schedules. Across the full regression set, the extra work amounted to 60 provider calls.
 
-\sub{Pairing and endpoint}
+\section{Pairing and endpoint}
 
 Each synthetic schedule starts both controllers from the same SQLite state and supplies the same faults. Commit visibility, receipt timing, replies and approval status can change independently. A weak indication that a key is absent does not license a second write. The combined operation receives both original command keys and identifies the unresolved receipt.
 
@@ -67,11 +73,39 @@ Separate receipt and closure calls & Verified completion within 12 calls & Devel
 \bottomrule
 \end{tabular}\par\endgroup
 
-\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/tree/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a}{\texttt{2b034ce8cef0}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
 
 \normalsize
 
-\chaptertitle{02\quad EVIDENCE}{Experimental record}
+
+
+\section{Provider semantics and fault injection}
+
+\subsection{Which state has to survive a timeout?}
+
+Each command has a stable identity, an approved payload and an intended slot. Separate the Boolean fact that a write committed from the Boolean fact that its receipt is visible. A read can fail to establish visibility even when the event occupies the correct slot. A controller that interprets every negative observation as permission to resubmit introduces an ambiguity precisely where the experiment needs a unique effect.
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10813\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.10813\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.32302\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.46073\dimexpr\linewidth-27pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Commit & \bfseries\color{Teal} Receipt & \bfseries\color{Teal} Provider observation & \bfseries\color{Teal} Acceptable progression \\
+\midrule
+Absent & Absent & No durable effect yet & Submit only under the original key and current approval \\
+Present & Delayed & Weak absence or pending observation & Reconcile or transfer control with the uncertainty recorded \\
+Present & Visible & Receipt identifies the write & Check the other slot and durable closure \\
+Present & Visible & Approval has ceased to apply & Refuse a newly unauthorized transition \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+A closure witness contains two distinct command identities and the corresponding approved slots. A positive application reply cannot substitute for that witness. In the paired experiment the verifier observes the durable records after execution. An inconclusive handoff remains a completion failure even if its decision to stop was prudent.
+
+\subsection{An impossibility argument with one call left}
+
+Compare histories with the same observations until the final call. In the first, a missing receipt conceals a commit. In the second, the write has yet to occur. Assume a closure requires verification and a separate call, the closure bit is initially clear, and a read alone leaves it clear. A final read distinguishes the histories but uses up the last call. An unconditional declaration without verification is unsound in the second history. A randomized mixture cannot ensure sound completion in both because either action with positive probability retains its failure case.
+
+The provider can instead validate the two keys, check present authority and set the bit in one transaction. If either proof is missing the transaction refuses. This changes the set of attainable verified outcomes only where there is a resolvable state. It cannot manufacture an unavailable receipt before the deadline or grant revoked authority.
+
+\section{Results for the specified comparison}
 
 \begingroup 
 
@@ -97,7 +131,76 @@ The regression set adds one closure for about 8.57 extra calls. The ratio is com
 
 \endgroup
 
-\chaptertitle{03\quad ANALYSIS}{How many calls is a completed request worth?}
+
+
+\section{Work accounting and paired uncertainty}
+
+\subsection{Which resources changed?}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.15\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.12\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.12\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.15\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16\dimexpr\linewidth-45pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Sample and interface & \bfseries\color{Teal} Handoffs & \bfseries\color{Teal} Calls & \bfseries\color{Teal} Ticks & \bfseries\color{Teal} Receipts & \bfseries\color{Teal} SQL reads \\
+\midrule
+Regression separate & 104 & 1594 & 1810 & 636 & 14692 \\
+Regression joint & 97 & 1654 & 1870 & 704 & 15335 \\
+Calibration separate & 47 & 566 & 653 & 223 & 5550 \\
+Calibration joint & 43 & 582 & 669 & 243 & 5789 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+Receipt counts refer to checks, while SQL reads count lower-level operations. Regression added 68 checks and 643 reads. Calibration added 20 checks and 239 reads for four extra completions. The regression subset under budget pressure accounts for the entire increase in provider calls, from 481 to 541. Its 66 control handoffs became 59 handoffs and seven completions. A request budget is therefore distinct from a fixed fleet-wide work budget.
+
+\subsection{Two inferences from the same matched table}
+
+Write $G$ for a pair completed only by the joint operation and $L$ for the reverse. Under marginal equality and independent exchangeable orientations, conditioning on $m=G+L$ gives $G\sim\mathrm{Binomial}(m,1/2)$. Observing all gains has two-sided probability $2^{1-m}$ for $m>0$. The registered difference interval instead treats gain and loss as two marginal rates with a common scheduled denominator.
+
+For $x$ events in $n$ trials define $L_x$ and $U_x$ by the lower 0.0125 and upper 0.9875 beta quantiles. Set $L_0=0$ and $U_n=1$ at the boundaries.
+
+\mathline{L_x=B^{-1}_{x,n-x+1}(0.0125),\qquad U_x=B^{-1}_{x+1,n-x}(0.9875).}
+
+Each marginal interval has coverage at least 97.5\% under binomial sampling. By the union bound both cover with probability at least 95\%, even though a pair cannot be a gain and a loss. On this event subtraction preserves the ordered bounds.
+
+\mathline{L_G-U_L\ \leq\ p_G-p_L\ \leq\ U_G-L_L.}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25253\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.12121\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.12121\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.17172\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16162\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.17172\dimexpr\linewidth-45pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Sample & \bfseries\color{Teal} Pairs & \bfseries\color{Teal} Wins & \bfseries\color{Teal} Exact p & \bfseries\color{Teal} Lower & \bfseries\color{Teal} Upper \\
+\midrule
+Regression & 240 & 7 & 0.015625 & \ensuremath{-}0.79\% & 6.39\% \\
+Calibration & 96 & 4 & 0.125000 & \ensuremath{-}3.53\% & 11.31\% \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+The lower endpoint charges the gain rate for uncertainty in an unobserved loss rate. The conditional test removes the frequency of discordance. These constructions are not inverses. In regression the conditional test rejects equality at 5\% while the simultaneous interval still includes zero. Reporting both preserves the original decision rule and explains the discrepancy. Calibration has only four informative pairs. Combining the samples after inspecting them would change the design.
+
+\subsection{What remains independent?}
+
+The registration specifies 2,176 pairs on profiles 162000 through 164175, deadlines 8, 10, 12 and 13, and an external call cap of 12. The follow-up recovery record contains 1,251 of 6,144 observations. The remaining 4,893 have no recorded outcomes. Even if every observed case succeeded, the unconditional success proportion could be as low as 20.36\% with all remaining cases unsuccessful. The load plan lists 54 conditions by ten batches and supplies no measured cells. Neither inventory resolves the independent comparison.
+
+\section{What a single observation reveals at the deadline}
+
+The one-tick reference preserves 66 cases with the control reason that the read and receipt checks together exceed the remaining allowance. Grouping the public reply against the recorded two-effect state at the deadline gives a second test of the information available to a client.
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3119\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.22937\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.22937\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.22937\dimexpr\linewidth-27pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Public reply & \bfseries\color{Teal} Cases & \bfseries\color{Teal} Both effects & \bfseries\color{Teal} Fewer than two \\
+\midrule
+Absent & 36 & 7 & 29 \\
+Pending & 15 & 0 & 15 \\
+Success & 8 & 7 & 1 \\
+Unsupported & 6 & 1 & 5 \\
+Failed & 1 & 0 & 1 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+A rule using only the reply cannot classify the two-effect bit perfectly even on this fixed set. Within each reply category the best possible constant label makes at least the smaller of the two cell counts in errors. Summing the row minima gives nine errors in 66 cases. The majority rule in each row attains that bound, so it is sharp on this table. A controller can also read other state and the two-effect bit does not certify legal completion. The calculation isolates exactly what the reply discards.
+
+In the separate functionality check, 16 schedules offered the combined method and 16 did not. Seven arms ran on each. All 112 unsupported arm-schedule combinations avoided the combined call. On the supported boundary case, weak absence prevented verified completion even though one arm could make the combined call and another could issue a separate lookup. This is the appropriate negative control for the claim that one remaining call always suffices.
+
+\section{How many calls is a completed request worth?}
 
 Let $a$ be the number of calls left, $u$ the number of unresolved receipts and $z$ the durable closure bit. With $a=u=1$ and $z=0$, the separate interface must resolve the receipt and then set $z$. A successful atomic provider operation can do both before the deadline.
 
@@ -126,33 +229,27 @@ Charge $c$ per provider call and value a verified closure at $v$. With no other 
 
 At six calls per closure, calibration favors reconciliation while regression favors separate calls. This is a sensitivity calculation in call equivalents. It does not assign a price to an invalid closure or allow the budget to be exceeded.
 
-\chaptertitle{04\quad VERIFICATION}{Recovering the paired information}
+
+
+\section{Reproducing the comparison}
 
 \kicker{Audit unit\quad fault schedule}
 
 For each key, join the command to a committed slot and a valid receipt. Test the case with a lost reply separately from an absent commit. Recompute calls by schedule before summing. Preserve the original study intervals. A sign test on discordant pairs conditions on their number and need not reproduce those intervals.
 
-\sub{Statistical considerations}
-
-For two binary outcomes measured on the same eligible units, let $g$ count changes from failure to success and $l$ changes from success to failure. Define $D_i$ as candidate success minus reference success. Under independent pairs the sample mean and its estimated variance are
-
-\mathline{\bar D=\frac{g-l}{n},\qquad \widehat{\operatorname{Var}}(\bar D)=\frac{g+l-n\bar D^2}{n(n-1)}\quad(n>1).}
-
-Each discordance contributes one squared difference and each agreement contributes zero. Centering these squares and dividing by the sample degrees of freedom gives the variance formula. Marginal success totals recover the numerator of the mean, but generally leave $g+l$ unknown.
-
-Retain tied failures in the denominator. When records share an underlying source, sum paired changes within that source before assessing uncertainty. An exact sign comparison assumes independent orientations under its null. A test on a selected subset answers a narrower question than a comparison across all scheduled cases.
-
 \sub{Verification}
 
 Run {\small\texttt{python scripts/\allowbreak{}verify\_results.py}} against the stored evidence, then replay regression and calibration into separate directories with {\small\texttt{work.extensions.paired}}. Compare schedule-level outcomes and hashes before interpreting totals. Both cohorts informed development. The registered 2,176-pair study remains the independent test.
 
-\chaptertitle{05\quad SOURCES}{Evidence and references}
 
-\sub{agentguard-mcp-reconcile}
 
-{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+\section{Study records and references}
+
+\subsection{Source files at the evidence revision}
 
 \begingroup\small\raggedright
+
+
 
 \entry{R1}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/README.md}{Project documentation}}
 
@@ -164,13 +261,25 @@ Run {\small\texttt{python scripts/\allowbreak{}verify\_results.py}} against the 
 
 \entry{R5}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/evidence/confirmation/design.json}{evidence/\allowbreak{}confirmation/\allowbreak{}design.json}}
 
+
+
+\entry{E1}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/diagnostics/one_tick_reference.json}{diagnostics/\allowbreak{}one\_\allowbreak{}tick\_\allowbreak{}reference.json}}
+
 \endgroup
 
-\sub{Methods and data}
+\subsection{Methods and data}
+
+
 
 The stateful benchmarks [M1, M2] provide context for checking effects after a conversation. Here the endpoint also requires durable closure. Matched binary comparisons [M3] preserve the common fault schedule.
 
+
+
+\textsf{\color{Teal}[S1]} The sign calculation conditions on informative pairs. The simultaneous interval instead uses the entire scheduled cohort.
+
 \begingroup\small\raggedright
+
+
 
 \entry{M1}{\href{https://arxiv.org/abs/2408.04682}{Jiarui Lu et al. (2024). ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities. arXiv 2408.04682.}}
 
@@ -178,9 +287,15 @@ The stateful benchmarks [M1, M2] provide context for checking effects after a co
 
 \entry{M3}{\href{https://doi.org/10.1007/BF02295996}{Q. McNemar (1947). Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. Psychometrika. 10.1007/BF02295996}}
 
+
+
+\entry{S1}{\href{https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/signtest.htm}{National Institute of Standards and Technology. Dataplot reference manual. Sign test.}}
+
 \endgroup
 
-\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+\medskip\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+
 
 {\small\sffamily\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile}{ReviveCoding / agentguard-mcp-reconcile}\par}
 
