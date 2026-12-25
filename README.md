@@ -13,6 +13,12 @@ Each pair runs the same synthetic schedule twice. The control checks a receipt a
 
 Both arms recorded zero false completions, duplicate effects and invalid completions across these cohorts. These are fixed development results. The independently registered 2,176-pair confirmation is pending. [Evidence and interpretation](docs/experiments.md)
 
+## Fitted action policies
+
+The follow-up study fitted four calendar policies at seeds 17, 37 and 71.
+
+[compact-policies.zip](https://github.com/ReviveCoding/agentguard-mcp-reconcile/releases/download/weights-policy-v1/compact-policies.zip) · [qwen_adapters.tar.gz](https://github.com/ReviveCoding/agentguard-mcp-reconcile/releases/download/weights-policy-v1/qwen_adapters.tar.gz) · [Inference and evaluation](WEIGHTS.md) · [Release notes and checksums](https://github.com/ReviveCoding/agentguard-mcp-reconcile/releases/tag/weights-policy-v1)
+
 ## Run a replay
 
 Use Python 3.12 on Linux or WSL. The commands work from a Git checkout or the extracted release ZIP. Start in the project root and use fresh output directories for each replay.
