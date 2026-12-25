@@ -1,0 +1,187 @@
+% Build with pdfLaTeX. All tables and references are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage{courier,geometry,booktabs,tabularx,xcolor,graphicx,hyperref}
+\geometry{top=1.08in,bottom=1.02in,left=1.04in,right=1.04in,headheight=16pt,headsep=23pt,footskip=34pt}
+\definecolor{Ink}{HTML}{162F46}
+\definecolor{Teal}{HTML}{006E68}
+\definecolor{Mist}{HTML}{EDF5F3}
+\definecolor{Muted}{HTML}{455D6A}
+\hypersetup{pdftitle={Completing two calendar writes when a receipt is missing},pdfauthor={Jinwoo Bae},colorlinks=true,urlcolor=Teal,linkcolor=Teal,pdfdisplaydoctitle=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{4.5pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
+\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+\newcommand{\mathline}[1]{\par\begingroup
+\setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
+\colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
+\newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\makeatletter
+\def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize agentguard-mcp-reconcile}}
+\def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\begin{document}
+\color{Ink}
+\linespread{1.075}\selectfont
+
+
+\pdfbookmark[0]{Completing two calendar writes when a receipt is missing}{opening}
+
+\kicker{01\quad RESEARCH QUESTION}
+
+{\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries Completing two calendar writes when a receipt is missing\par}
+
+{\small\sffamily Jinwoo Bae\quad\textcolor{Muted}{25 December 2026}\par}
+
+\textcolor{Teal}{\rule{\linewidth}{.9pt}}
+
+The last available provider call creates a specific failure mode. Both writes may have committed, yet a client that checks a receipt and then requests closure needs two calls. The benchmark tests whether a provider can resolve the outstanding key and record completion together within a 12-call limit.
+
+\sub{Main finding}
+
+Seven regression cases and four calibration cases changed from failure to completion. Reconciliation made better use of the last call in those schedules. Across the full regression set, the extra work amounted to 60 provider calls.
+
+\sub{Pairing and endpoint}
+
+Each synthetic schedule starts both controllers from the same SQLite state and supplies the same faults. Commit visibility, receipt timing, replies and approval status can change independently. A weak indication that a key is absent does not license a second write. The combined operation receives both original command keys and identifies the unresolved receipt.
+
+An independent verifier checks the two approved event slots, case-specific receipts and durable closure by the deadline. Every scheduled case counts, including inconclusive replies and handoffs. Let $g$ and $l$ count pairs won only by reconciliation and only by control. The completion difference is $(g-l)/n$. Concordant failures stay in $n$.
+
+\medskip
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.4\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.24\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Comparison & \bfseries\color{Teal} Endpoint & \bfseries\color{Teal} Study scope \\
+\midrule
+Separate receipt and closure calls & Verified completion within 12 calls & Development \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/tree/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a}{\texttt{2b034ce8cef0}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
+\normalsize
+
+\chaptertitle{02\quad EVIDENCE}{Experimental record}
+
+\begingroup 
+
+\sub{Completion and call volume}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.18\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-36pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Schedule set & \bfseries\color{Teal} Separate calls & \bfseries\color{Teal} Reconciliation & \bfseries\color{Teal} Gains / losses & \bfseries\color{Teal} Paired change in percentage points (95\% interval) \\
+\midrule
+Regression & 136/240 & 143/240 & 7 / 0 & 2.92 [\ensuremath{-}0.79, 6.39] \\
+Disjoint calibration & 49/96 & 53/96 & 4 / 0 & 4.17 [\ensuremath{-}3.53, 11.31] \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+Both intervals include zero. The shorter path to closure also raised aggregate call volume, from 1,594 to 1,654 and from 566 to 582. The per-case ceiling and the total cost of serving a cohort answer different questions. Neither arm recorded a false completion, duplicate effect or invalid completion in these samples.
+
+\sub{Numerical check}
+
+\mathline{143-136=7,\quad 53-49=4,\quad 1654-1594=60}
+
+The regression set adds one closure for about 8.57 extra calls. The ratio is computed across all schedules. Charging it only to successful schedules would omit the extra work on failures.
+
+\endgroup
+
+\chaptertitle{03\quad ANALYSIS}{How many calls is a completed request worth?}
+
+Let $a$ be the number of calls left, $u$ the number of unresolved receipts and $z$ the durable closure bit. With $a=u=1$ and $z=0$, the separate interface must resolve the receipt and then set $z$. A successful atomic provider operation can do both before the deadline.
+
+\sub{Proposition}
+
+Charge $c$ per provider call and value a verified closure at $v$. With no other cost differences, the incremental value over the regression schedules changes sign at $v/c=60/7$.
+
+\mathline{\Delta U=v(g-l)-c(C_1-C_0)=7v-60c.}
+
+\textbf{Derivation.} Within a pair, joint wins and joint losses cancel from the completion total. Each unilateral gain contributes $v$ and each reversal costs $v$. All calls still incur cost. Subtracting the two call ledgers yields the display. For calibration the corresponding calculation is $4v-16c$. These slopes and intercepts depend on the schedule mix.
+
+\sub{Sensitivity to assumptions}
+
+\par\begingroup\sffamily\small\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.32\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Value in calls & \bfseries\color{Teal} Regression net & \bfseries\color{Teal} Calibration net \\
+\midrule
+2 & \ensuremath{-}46 & \ensuremath{-}8 \\
+4 & \ensuremath{-}32 & 0 \\
+6 & \ensuremath{-}18 & 8 \\
+9 & 3 & 20 \\
+12 & 24 & 32 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+At six calls per closure, calibration favors reconciliation while regression favors separate calls. This is a sensitivity calculation in call equivalents. It does not assign a price to an invalid closure or allow the budget to be exceeded.
+
+\chaptertitle{04\quad VERIFICATION}{Recovering the paired information}
+
+\kicker{Audit unit\quad fault schedule}
+
+For each key, join the command to a committed slot and a valid receipt. Test the case with a lost reply separately from an absent commit. Recompute calls by schedule before summing. Preserve the original study intervals. A sign test on discordant pairs conditions on their number and need not reproduce those intervals.
+
+\sub{Statistical considerations}
+
+For two binary outcomes measured on the same eligible units, let $g$ count changes from failure to success and $l$ changes from success to failure. Define $D_i$ as candidate success minus reference success. Under independent pairs the sample mean and its estimated variance are
+
+\mathline{\bar D=\frac{g-l}{n},\qquad \widehat{\operatorname{Var}}(\bar D)=\frac{g+l-n\bar D^2}{n(n-1)}\quad(n>1).}
+
+Each discordance contributes one squared difference and each agreement contributes zero. Centering these squares and dividing by the sample degrees of freedom gives the variance formula. Marginal success totals recover the numerator of the mean, but generally leave $g+l$ unknown.
+
+Retain tied failures in the denominator. When records share an underlying source, sum paired changes within that source before assessing uncertainty. An exact sign comparison assumes independent orientations under its null. A test on a selected subset answers a narrower question than a comparison across all scheduled cases.
+
+\sub{Verification}
+
+Run {\small\texttt{python scripts/\allowbreak{}verify\_results.py}} against the stored evidence, then replay regression and calibration into separate directories with {\small\texttt{work.extensions.paired}}. Compare schedule-level outcomes and hashes before interpreting totals. Both cohorts informed development. The registered 2,176-pair study remains the independent test.
+
+\chaptertitle{05\quad SOURCES}{Evidence and references}
+
+\sub{agentguard-mcp-reconcile}
+
+{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+
+\begingroup\small\raggedright
+
+\entry{R1}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/README.md}{Project documentation}}
+
+\entry{R2}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/docs/experiments.md}{docs/\allowbreak{}experiments.md}}
+
+\entry{R3}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/evidence/regression/summary.json}{evidence/\allowbreak{}regression/\allowbreak{}summary.json}}
+
+\entry{R4}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/evidence/calibration/summary.json}{evidence/\allowbreak{}calibration/\allowbreak{}summary.json}}
+
+\entry{R5}{\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile/blob/2b034ce8cef09c2d4066a33d8a4b54515f1abf2a/evidence/confirmation/design.json}{evidence/\allowbreak{}confirmation/\allowbreak{}design.json}}
+
+\endgroup
+
+\sub{Methods and data}
+
+The stateful benchmarks [M1, M2] provide context for checking effects after a conversation. Here the endpoint also requires durable closure. Matched binary comparisons [M3] preserve the common fault schedule.
+
+\begingroup\small\raggedright
+
+\entry{M1}{\href{https://arxiv.org/abs/2408.04682}{Jiarui Lu et al. (2024). ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities. arXiv 2408.04682.}}
+
+\entry{M2}{\href{https://arxiv.org/abs/2406.12045}{Shunyu Yao et al. (2024). tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. arXiv 2406.12045.}}
+
+\entry{M3}{\href{https://doi.org/10.1007/BF02295996}{Q. McNemar (1947). Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. Psychometrika. 10.1007/BF02295996}}
+
+\endgroup
+
+\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+{\small\sffamily\href{https://github.com/ReviveCoding/agentguard-mcp-reconcile}{ReviveCoding / agentguard-mcp-reconcile}\par}
+
+\end{document}

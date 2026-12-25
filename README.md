@@ -49,4 +49,6 @@ The replay writes SQLite ledgers to the supplied output directories. The final c
 
 [Experiment guide](docs/experiments.md) · [Third-party software and model provenance](THIRD_PARTY.md)
 
-[Technical report](TECHNICAL_REPORT.md)
+## Technical report
+
+[PDF](TECHNICAL_REPORT.pdf) · [LaTeX source](TECHNICAL_REPORT.tex) · [Short report](TECHNICAL_REPORT.md)
